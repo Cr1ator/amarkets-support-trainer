@@ -1,0 +1,842 @@
+[
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/cfd/",
+        "title": "CFD",
+        "content": "How are dividends on stock CFDs accrued?\nWhich Account Types Offer Cryptocurrency CFDs?\nAre CFD Contracts on Indices Available for All Account Types?\nWhich Account Types Offer Access to Energy CFDs?\nIs There an Expiration Date for the American Oil Contract?\nDo stock indices have dividend adjustments?\nWhy can quotes for spot contracts differ across brokers?\nHow are spot contracts different from futures contracts?\nHow does the split/stock consolidation process work at AMarkets?\nWhat Are the Benefits of Trading CFDs with AMarkets?\nWhy is the commission charged for trades with CFD?\nHow to calculate margin for a specific CFD position?\nWhich currency is a particular CFD denominated in?\nHow to calculate the profit on my trade?\nHow to calculate the volume of a specific CFD position?\nWhat are the underlying assets for CFDs?\nWhat are CFDs?"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/cfd/how-are-dividends-on-stock-cfds-accrued/",
+        "title": "How are dividends on stock CFDs accrued?",
+        "content": "A dividend is a payment made by a corporation to its shareholders as a distribution of profits, in accordance with the number of shares held. The Client agrees that if he has open positions in a particular share on the ex-dividend date, the amount equal to the dividend value of the trading instrument will be credited or deducted to/from the trading account in the “\nSwap\n” column. The amount of accrual/deduction will be calculated by the formula: Position volume in lots * contract size * dividend amount. The Client also acknowledges that if he has a BUY position, dividends will be credited to the trading account, and if he has an open SELL position, dividends will be written off. Relevant information about the dividend accrual dates is published on the Company’s website in the “\nCompany News\n” section on a weekly basis."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/cfd/how-does-the-split-stock-consolidation-process-work-at-amarkets/",
+        "title": "How does the split/stock consolidation process work at AMarkets?",
+        "content": "A stock split is an action in which a company divides its existing shares into multiple shares. After a split, the stock price will be proportionately reduced. Reverse stock splits (stock consolidation) are the opposite transaction, where a company divides, instead of multiplies, the number of shares that stockholders own, raising the market price accordingly. The Client agrees that in the event of a split or a reverse split in any trading instrument, all open positions held on the split date will be forcibly closed with the commentary “\nSplit\n”. The Сlient also agrees that in the event of a split or a reverse split in any trading instrument, all pending orders will be permanently deleted. Up-to-date information about the upcoming split/stock consolidation and its ratio are published on the Company’s website in the “\nCompany News\n” section on a weekly basis."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/cfd/how-to-calculate-the-profit-on-my-trade/",
+        "title": "How to calculate the profit on my trade?",
+        "content": "You need to subtract the opening price from the closing price of the transaction, multiply it by the number of lots and the contract size, and subtract the commission. Say you bought 3 lots of Brent oil (UKOIL) at 122.50 and are now selling it at 124.00. Your profit will bet: (124.00 (closing price) – 122.50 (opening price) x 3 (lot) x 1000 (contract size) – $30 (commission) = $4,470.\nTo calculate your profit on a Bitcoin trade (BTCUSD), subtract the opening price from the closing price of the trade, then multiply the result by the number of lots and the size of the contract and subtract the commission. For example, if you bought 0.5 lot of Bitcoin at $7,000 and sold it at $9,350 with a 1% commission. Your profit will be: ($9,350 (closing price) – $7,000 (closing price)) x 0.5 (lot) x 1 (contract size) – $35 (commission) = $1,140."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/cfd/how-to-calculate-the-volume-of-a-specific-cfd-position/",
+        "title": "How to calculate the volume of a specific CFD position?",
+        "content": "You need to multiply the current value of the index (futures) by the number of lots, and then multiply it by the size of the contract. For example, for 2 lots of USA500, the position volume will be: 2096.1 x 2 x 50 = 209 610 USD."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/cfd/what-are-cfds/",
+        "title": "What are CFDs?",
+        "content": "A contract for difference (CFD) is an arrangement where the differences in the settlement between the open and closing trade prices of a financial instrument are cash-settled. In other words, when you buy a contract, you are betting on the future growth of an asset, expecting to sell your contract at a higher price and make a profit from this price difference."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/cfd/which-currency-is-a-particular-cfd-denominated-in/",
+        "title": "Which currency is a particular CFD denominated in?",
+        "content": "CFDs are denominated in the national currency of the country, which index serves as the underlying asset for this contract. For example, the AUS200 CFD is denominated in Australian dollars. Profits or losses, as well as the margin, are automatically converted into the deposit currency (US dollars) at the current exchange rate."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/cfd/why-is-the-commission-charged-for-trades-with-cfd/",
+        "title": "Why is the commission charged for trades with CFD?",
+        "content": "The broker’s income from operations with CFD is formed either based on the commission or by expanding the spread. AMarkets uses the first option, giving its clients the opportunity to trade with the tightest spreads the market marker can offer."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-account-transfer/",
+        "title": "Trading account transfer",
+        "content": "What is the benefit for a broker to reopen positions?\nHow are the transactions sent to the interbank market if they are reopened at the prices at which they were opened by the Client with another broker?\nWhat will be the balance after the positions are reopened?\nHow to transfer my orders to AMarkets?\nIf I closed my positions with another broker, can I use the order reopening service at AMarkets?\nDoes the Company transfer pending orders?\nHow much funds do I need to deposit to my account? Why can this amount be smaller/greater than on my account with another broker?\nHow long does it take to process an order transfer request?\nWhat if the AMarkets trading conditions differ from those of another broker?\nCan I transfer my orders if another broker has an account in another currency?\nCan I transfer positions if another broker has a different trading platform? For example, can I transfer orders from MT5 to MetaTrader 4?"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-account-transfer/can-i-transfer-my-orders-if-another-broker-has-an-account-in-another-currency/",
+        "title": "Can I transfer my orders if another broker has an account in another currency?",
+        "content": "Yes, you can. Orders will be reopened on a trading account in the base currency – USD."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-account-transfer/can-i-transfer-positions-if-another-broker-has-a-different-trading-platform-for-example-can-i-transfer-orders-from-mt5-to-metatrader-4/",
+        "title": "Can I transfer positions if another broker has a different trading platform? For example, can I transfer orders from MT5 to MetaTrader 4?",
+        "content": "Yes, if the account conditions of another broker are close to AMarkets trading conditions."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-account-transfer/does-the-company-transfer-pending-orders/",
+        "title": "Does the Company transfer pending orders?",
+        "content": "Only market orders previously opened by the Client can be transferred to a trading account with the Company, while the existing pending orders Sell Limit, Sell Stop, Buy Limit and Buy Stop, as well as Stop Loss and Take Profit on open orders, cannot be transferred and need to be restored by the Client independently."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-account-transfer/how-are-the-transactions-sent-to-the-interbank-market-if-they-are-reopened-at-the-prices-at-which-they-were-opened-by-the-client-with-another-broker/",
+        "title": "How are the transactions sent to the interbank market if they are reopened at the prices at which they were opened by the Client with another broker?",
+        "content": "When trades are being reopened, AMarkets automatically opens the client’s transactions with the counterparty at the current market prices, which further allows to completely avoid conflicts of interest between the broker and the client."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-account-transfer/how-long-does-it-take-to-process-an-order-transfer-request/",
+        "title": "How long does it take to process an order transfer request?",
+        "content": "The order transfer requests are processed within 2 business days from the moment they are received by the Company. But AMarkets will do its best to process such requests as quickly as possible. In some cases, the period for processing a request may be extended."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-account-transfer/how-much-funds-do-i-need-to-deposit-to-my-account-why-can-this-amount-be-smaller-greater-than-on-my-account-with-another-broker/",
+        "title": "How much funds do I need to deposit to my account? Why can this amount be smaller/greater than on my account with another broker?",
+        "content": "In accordance with the terms of this service, you need to deposit at least 500 USD into your account. At the same time, the amount of your deposit must be equal to or more than the amount necessary to maintain the required margin for reopened positions.\nFor example, your account balance with another broker is $10,000 with $2,000 of unrealized loss and $8,000 equity. At the same time, you have an open position of 10 lots in USD/JPY with 1:500 leverage, the margin to maintain this position is $2,000. Thus, to reopen this position, you need to replenish your account with AMarkets for at least $2,000 to be able to maintain it.\nAfter you deposit this amount into your account, your balance will be $4,000 ($2,000 your own funds and $2,000 balance adjustment for the amount of loss taking into account the current market prices at the time of reopening). The equity will remain unchanged – $2,000, but in the future it will change depending on your result on the current position.\nIn this case, you should be aware that your free margin will amount to zero: $4,000 (balance) – $2,000 (required margin) – $2,000 (floating loss) = $0. Respectively, the amount of your deposit and current loss to the amount of margin for the current open position will be 100%. The Stop Out level at AMarkets is 20%, so we recommend replenishing your account with a larger amount to reduce trading risks."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-account-transfer/how-to-transfer-my-orders-to-amarkets/",
+        "title": "How to transfer my orders to AMarkets?",
+        "content": "You can transfer your trading account in a few simple steps:\n1) Create your personal account on the\namarkets.com\nwebsite.\n2) Get verified in your Personal account area by uploading a photo or a scan of the front page of your passport.\n3) Open a trading account with suitable trading conditions in your Personal area and fund it using any of the available payment methods. The minimum initial deposit is $500.\n4) Send a request letter to AMarkets\nsupport@amarkets.com\n, asking to transfer your trading account.\nIn the subject line of the letter, indicate “Request for order transfer”. In the body of the letter, specify the following information: “I, (indicate your full name), Wallet number at AMarkets, ask you to restore my open orders to my trading account (indicate the number of your trading account with AMarkets). I’m attaching my account data with another Company (login and investor password for the trading account, IP server of the company and numbers of market orders to be restored). I, (indicate full name), hereby confirm that I fully understand all the conditions for the restoration of my open orders. I understand and fully accept all the conditions for the restoration of open orders with AMarkets “."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-account-transfer/if-i-closed-my-positions-with-another-broker-can-i-use-the-order-reopening-service-at-amarkets/",
+        "title": "If I closed my positions with another broker, can I use the order reopening service at AMarkets?",
+        "content": "Yes, you can use this service even if you have no open positions."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-account-transfer/what-if-the-amarkets-trading-conditions-differ-from-those-of-another-broker/",
+        "title": "What if the AMarkets trading conditions differ from those of another broker?",
+        "content": "Requests for orders transfer are processed if the account conditions of another broker are close to AMarkets account conditions (at least a set of trading instruments when transferring orders must be available at AMarkets)."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-account-transfer/what-is-the-benefit-for-a-broker-to-reopen-positions/",
+        "title": "What is the benefit for a broker to reopen positions?",
+        "content": "This service is mainly beneficial for a trader himself. He gets better trading conditions and access to all AMarkets services. AMarkets, on the other hand, gets a new client and commission from his trading turnover in the form of markup."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-account-transfer/what-will-be-the-balance-after-the-positions-are-reopened/",
+        "title": "What will be the balance after the positions are reopened?",
+        "content": "When carrying out the transfer of positions, the client’s trading account balance is adjusted by the amount of total profit/loss on positions to be transferred, taking into account the current market prices at the time of the transfer. The equity level at the time of reopening remains unchanged and equal to the client’s deposit amount, but in the future, it will change depending on the result on current positions."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/",
+        "title": "Trading platforms MetaTrader 4 and MetaTrader 5",
+        "content": "Why can margin requirements for positions opened during news releases change?\nWhich AMarkets Accounts Are Subject to Trading Commissions?\nHow Can I Find Out Which Payment Methods Are Available?\nWhat Instruments Are Available on the MT4/MT5 Platforms?\nWhich Account Types Can Have Swap-Free Status?\nWhat Is a Spread, and What Types Does AMarkets Offer?\nWhere Can I Find Information about Each Instrument?\nCan I Change the Server to Which My Account Is Connected?\nAre There Any Restrictions Regarding Trading Methods?\nWhich instruments are subject to increased margin requirements during news releases?\nCan a Friend or Relative Trade on My Behalf?\nHow are margin requirements calculated during news releases?\nCan I trade during news releases?\nClose by\nHow to log in to the MT5 trading platform?\nWhat is trading history compression?\nHow to use leverage?\nHow to log in to your MT5 platform on MacOS\nHow to improve your trading performance with the \"Trade Analyzer\" from AMarkets?\nPosition accounting systems: netting and hedging\nSetting a Trailing Stop in MetaTrader 4\nWhere Can I Find Information About My Bonuses?\nIs It Necessary to Close Open Trades When Installing an Expert Advisor on a VPS?\nIs It Possible to Trade While Traveling Abroad?\nHow to Partially Close an Order?\nHow to Set Stop Loss and Take Profit\nDoes the Price Movement Differ Between Real and Demo Accounts?\nCan Margin Requirements Increase on Certain Days?\nDo I Own the Stocks I Trade?\nWhat Is the Difference Between a Pip and a Point?\nHow to set the maximum deviation from the quoted price when placing an order?\nAre Trading Signals Available at AMarkets?\nWhat Is a Hedging Order, and Can It Be Partial?\nIs It Possible to Trade on Weekends?\nHow Can I Find Out Who My Agent Is?\nWhat Restrictions Apply If Verification Is Not Completed?\nIs There an Expiration Date for Oil CFD Contracts?\nHow to Change or Choose Leverage?\nHow to Calculate the Amount of Funds Required to Open an Order?\nHow to install the MetaTrader 4 and MetaTrader 5 trading platforms on macOS\nHow to open and close orders in MetaTrader?\nInstalling MetaTrader and Connecting to a Trading Account\nCan I Use Indicators on the Mobile Trading Platform?\nInterface MT4 iPhone\nHow to Partially Close a Trade in the MetaTrader Mobile App\nHow to open trades in MT on iPhone?\nHow to download MT on iPhone and connect to trading account?\nHow to add / remove trading tools in MetaTrader on iPhone?\nWhat is the maximum volume of open position?\nDifferent ways how you can open orders in MetaTrader\nMetaTrader 4 MultiTerminal\nSymbol Suffixes in MetaTrader 4 and MetaTrader 5 Trading Platforms\nWhy do different brokers provide slightly different quotes?\nWhich trading platforms are available to AMarkets’ clients?\nWhere can I download the trading platform?\nHow to connect to an account in MetaTrader platform?\nAvailable server addresses\nHow to show the Ask line on a price chart?\nIs trading using Expert Advisors allowed?\nWhat time is displayed in the trading platform?\nWhat is the maximum deviation from the quoted price, and what is this function used for?\nWhy Am I Seeing Only Some Currencies in Market Watch?\nWhat is a trailing stop?\nHow Long Can I Keep a Position Open?\nWhy has my account history disappeared?\nWhat is the History Center in MT4?\nHow to Generate a Trading Report in MT4/MT5\nWhere Can You View Account Balance and Trade History in MT4/MT5?\nHow to Add Custom Indicators or Expert Advisors in MT4/MT5\nIs trading the news allowed?\nWhat Are Stop and Limit Pending Orders? How Do They Work?\nThe Order Was Closed by Stop Loss, Even Though that Price Wasn't on the Chart\nWhy did the “Modify” button become inactive when I tried to set Stop Loss or Take Profit for an already open position?\nWhat is Stop Loss (S/L) and Take Profit (T/P)?\nWhat Is a MultiTerminal?\nHow to add indicators in MetaTrader?\nWhy are there different suffixes for currency pairs and metals at AMarkets?\nHow to install Expert Advisor and activate it in MetaTrader?"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/available-server-addresses/",
+        "title": "Available server addresses",
+        "content": "For a live account – AMarkets-Real, for a demo account – AMarkets-Demo."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/how-to-add-indicators-in-mt4-on-iphone-rsi-moving-average-macd/",
+        "title": "Can I Use Indicators on the Mobile Trading Platform?",
+        "content": "You can use all built-in indicators in the mobile version of the MetaTrader terminal. This video provides a detailed explanation of how to add the desired indicator."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/different-ways-how-you-can-open-orders-in-metatrader/",
+        "title": "Different ways how you can open orders in MetaTrader",
+        "content": "In this video, we will demonstrate different ways how you can open orders in MetaTrader."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/how-to-add-remove-trading-tools-in-metatrader-on-iphone/",
+        "title": "How to add / remove trading tools in MetaTrader on iPhone?",
+        "content": "In this video, we will tell you how to add or remove trading tools in MetaTrader on your iPhone."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/how-to-add-indicators-in-metatrader/",
+        "title": "How to add indicators in MetaTrader?",
+        "content": "This video will teach you how to add different indicators in MetaTrader."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/how-to-connect-to-an-account-in-metatrader-platform/",
+        "title": "How to connect to an account in MetaTrader platform?",
+        "content": "Use the login information from the letter that came after opening the account.\nTo start working with your trading account, you need to connect to it using data (login and password) emailed to you when you registered your account.\nBe careful not to select an extra space or character when you copy the data.\nAlso make sure to choose the correct server: for a live account select AMarkets-Real, for a demo account – AMarkets-Demo.\nFig. 1 – Authorization in web-terminal and desktop version\nFig. 2 – Authorization process in MetaTrader 5 application"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/how-to-download-mt-on-iphone-and-connect-to-trading-account/",
+        "title": "How to download MT on iPhone and connect to trading account?",
+        "content": "This video will provide you with step-by-step instructions on how to install the MetaTrader 4 trading platform and connect to your trading account using the mobile version of the platform."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/how-to-install-expert-advisor-and-activate-it-in-metatrader/",
+        "title": "How to install Expert Advisor and activate it in MetaTrader?",
+        "content": "In this video, you will learn how to install Expert Advisor and activate it in the MetaTrader trading platform."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/how-to-install-the-metatrader-4-and-metatrader-5-trading-platforms-on-macos/",
+        "title": "How to install the MetaTrader 4 and MetaTrader 5 trading platforms on macOS",
+        "content": "To install the MetaTrader 4 and MetaTrader 5 trading platforms on the Macintosh Operating System, for macOS Catalina or later versions, you should perform the following steps:\n1. Download and run the dmg file for the preferred trading platform: MetaTrader 4 or MetaTrader 5.\n2. Drag the platform icon to the Applications folder and wait for the installation to finish.\n3. Run MetaTrader terminal.\n4. In the “Enter broker name” or “Address” field enter “AMarkets” and click “Scan”. Then select a suitable server to connect: AMarkets-Real for live trading accounts and AMarkets-Demo for a demo account.\n5. Enter your login and password for your AMarkets trading account in the “Existing trade account” field or, if necessary, create a new account in this window.\n6. If you have entered your login details correctly, you will be connected to your trading account."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/how-to-open-and-close-orders-in-metatrader/",
+        "title": "How to open and close orders in MetaTrader?",
+        "content": "This video tells you how to open and close orders in MetaTrader."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/how-to-open-trades-in-mt-on-iphone/",
+        "title": "How to open trades in MT on iPhone?",
+        "content": "This video will provide you with step-by-step instructions on how to open trades in MetaTrader trading platform on your iPhone."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/how-to-set-the-maximum-deviation-from-the-quoted-price-when-placing-an-order/",
+        "title": "How to set the maximum deviation from the quoted price when placing an order?",
+        "content": "During strong market movements or server overload, it can be difficult to place an order. To save yourself some time, you can use the “Enable maximum deviation from quoted price” function.  To do this, in the order window of the trading terminal, “tick” the “Enable maximum deviation from quoted price” option and set the permissible price deviation value in points."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/how-to-show-the-ask-line-on-a-price-chart/",
+        "title": "How to show the Ask line on a price chart?",
+        "content": "Select “Charts” in the menu and click on “Properties” in the drop-down list or simply press F8 on the keyboard.\nIn the new window that opens, select the “Common” tab and check the box “Show Ask line”. Then, click OK."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/how-to-download-install-metatrader-and-connect-to-your-account/",
+        "title": "Installing MetaTrader and Connecting to a Trading Account",
+        "content": "Installing the Terminal\nTo install the terminal, you need to download the installer and run it. Download the setup file for\nMetaTrader 4\nor\nMetaTrader 5\n. Next, choose the installation directory for the program and follow the wizard’s instructions. Once the installation is complete, the terminal will launch automatically.\nAuthorization\nAuthorization is the process of connecting your trading terminal to the server using a login and password, which grants access to manage your trading account. The terminal offers two types of access: main and investor.\nMain access: Logging in with the main password gives you full control over the terminal and your account.\nInvestor access: This allows you to view the account status, analyze price data, and use custom indicators or Expert Advisors. However, you cannot perform trading operations or use Expert Advisors to trade. This access is ideal for demonstrating the trading process without risking trades.\nTo log in, right-click the account number in the Navigator window and select Login to trade account from the context menu, or choose this option from the File menu. In the login window, enter your account number, password (either trade or investor), and select the server, AMarkets-Real or AMarkets-Demo. Once all details are filled in, click OK to connect.\nIf the Save account information option is enabled, the terminal will automatically log in to the last used account upon the next launch. Similarly, the Keep personal settings and data at startup option ensures the same behavior. However, if this option is disabled, all data related to previously used accounts and saved passwords will be deleted the next time the terminal is restarted.\nThis video will show you how to install the MetaTrader 4 trading platform and connect to your trading account."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/interface-mt4-iphone/",
+        "title": "Interface MT4 iPhone",
+        "content": "In this video, we will tell you how to customize the interface of your MetaTrader 4 mobile app on your iPhone."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/is-trading-the-news-allowed/",
+        "title": "Is trading the news allowed?",
+        "content": "Yes, you can trade the news, but you should consider the following factors arising from sharp price movements:\nthe dealer has the right to reject the Client’s order (requote) for accounts with Instant execution;\na trade can be opened at a price different from that received during the last market prices update for accounts with the Market execution;\nStop & Limit corridor can be extended for accounts with Instant execution."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/is-trading-using-expert-advisors-allowed/",
+        "title": "Is trading using Expert Advisors allowed?",
+        "content": "Yes, our company allows trading using expert advisors.\nAfter\nregistration\n, you will have access to a\ndatabase\nof more than 100 expert advisors."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/metatrader-4-multiterminal/",
+        "title": "MetaTrader 4 MultiTerminal",
+        "content": "MetaTrader 4 MultiTerminal is a new component of MetaTrader 4 Online Trading Platform, designed specifically for simultaneous management of multiple accounts. It’s an effective tool both for professional asset managers and for independent traders working with several accounts simultaneously.\nThe platform allows trading with several accounts at the same time without switching them.\nThe new terminal successfully combines great functionality, which allows effective handling of multiple accounts, with exceptional usability. The interface is similar to that of the MetaTrader 4 Client Terminal. It is very user-friendly, any traders already using the MetaTrader 4 Client Terminal can easily familiarize themselves with this new program within a few minutes.\n+ manage 128 real and 10 demo accounts\n+ open positions for all accounts in a fraction of a second\n+ 5 types of trade volume distribution among accounts when placing a new order.\nGetting started\nTo get started, you need to connect MultiTerminal to the server – go to “Tools-Options” and select one of the available servers from the list in the “Server” tab.\nNew order\nPositions in the MultiTerminal can be opened using “New order” or “Pending order” tabs, depending on the type of order you want to place. When placing an new order you will need to set the parameters.\nAlso, you can open counter positions for any account. To do this, select the direction for the desired account.\nAll open positions and pending orders are displayed in the “Orders” tab. All trading operations data is displayed as a table with fields.\nPending orders\nPending orders can be placed using the “Pending” tab. Pending orders for all or some of the managed accounts can be placed in this tab. Every connected account is represented as a table line.\nIn the “Modify order” tab you can adjust all or several orders placed for one or several accounts. If only some of positions or orders should be modified, these particular positions or orders should be checked.\nDelete pending order\nTo delete a pending order, use the corresponding tab “Delete order”. In this tab, you can delete all or some orders for all or some of the managed accounts.\nLot allocation\nWhen placing new orders in MultiTerminal, a trader can choose among different methods of lot allocation:\nPredefined volume\n— when placing an order a trader can specify the lots amount for each order and determine trading volume for each account.\nTotal volume for each order\n— the total volume will be used at placing of every order.\nEqual parts\n—  the total volume will be allocated in equal parts among all orders.\nOn equity ratio\n— the total volume will be allocated among the orders based on the equity percentage in accounts.\nOn free margin ratio\n—  the total volume will be allocated among the orders based on the percentage of free funds (Equity) in accounts.\nClosing a position\nPositions can be closed using the “Close” tab. Select the trading instrument for which you want to close the position and click the corresponding “Close” button. It is worth noting that when you select a specific instrument, only those accounts that have open positions for this instrument will be automatically displayed.\nClose By\nAn opposite position in relation to the given position is a counter position for the same instrument. If there is one or more counter positions among open positions, the selected position can be closed by the counter one. Counter positions can be closed using the “Close By” tab. In this tab, one can close a position by a counter position for all or selected accounts. Each connected account with open counter positions is displayed in a table line. If you don’t want to close a counter position for a particular account, uncheck the box with this account. To close a position, select it from the account’s popup positions list, then check a counter position in the list of opposite positions and press “Close”.\nPlease note:\nIf the amount of lots of counter positions was different, the position with a greater volume will remain open. The volume of the remaining position (the number of lots) will be equal to the difference between the volumes of counter positions, and its direction and opening price (short or long) – will be equal to the bigger (in volume) position.\nMultiple Close By\nMultiple close of several counter positions allows simultaneous closing of more than two counter positions for one instrument. Several counter positions can be closed using the “Multiple Close By” tab. Counter positions for all or some of the managed accounts can be closed using this tab. Every connected account that has open counter positions and every open position are displayed in table lines. If there is no need to close positions for an account, this account line must be unchecked in the table. To close counter positions for a particular instrument, press “Multiple Close By” button.\nPlease note:\nIf the difference between counter positions volume sums is not equal to zero, the operation will result in opening of a new position with the volume equal to this difference. The newly opened position will further participate in multiple close but in accordance with its opening time (earlier positions will be closed first), until either all positions are closed or the last resulting position is opened.\nOther features\nMarket Watch:\nLike in the Meta Trader 4, in the “Market Watch” window one can view the list of financial instruments, for which the terminal gets quotes from the server.\nTrade History:\nThe “History” tab displays the history of trading operations for one or all managed accounts.\nIn order to track the history for a particular account, you need to double-click on the account in the “Accounts” window.\nToolbox:\nLike MetaTrader 4, MultiTerminal contains a Toolbox window with different tabs: news, alerts, mailbox, journal, etc. In order to view the information, select the appropriate tab in the toolbox window."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/position-accounting-systems-netting-and-hedging/",
+        "title": "Position accounting systems: netting and hedging",
+        "content": "Two position accounting systems are supported in the MetaTrader5 trading platform: hedging and netting.\nWith a hedging system, you can have multiple open positions on one and the same trading instrument, including opposite positions. If you have an open position in an instrument and execute a new trade (or a pending order is triggered), a new position will be additionally opened. Your current position does not change. MetaTrader 4 platform supports only the hedging position accounting system.\nWith a netting system, you can have only one open position on each trading instrument at any given time. Oppositely directed positions on a single symbol are not allowed. If there is an open position in an instrument, placing a trade in the same direction increases the volume of this position. If you already have an open position and place another order in this same instrument in the opposite direction, the volume of the existing position will be reduced. The position will be closed if the new trade volume is equal to the current position volume or reversed if the volume of the opposite trade is greater than the current position."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/symbol-suffixes-in-metatrader4-and-metatrader5-trading-platforms/",
+        "title": "Symbol Suffixes in MetaTrader 4 and MetaTrader 5 Trading Platforms",
+        "content": "Dear clients\n, when performing trading operations in MetaTrader 4 and MetaTrader 5 terminals, please take into account that some of the instruments are displayed with suffixes. We kindly ask you to use the symbol suffixes which correspond to your account type.\nWhen changing the type of account in the trading platform, right-click anywhere in the Market Watch window to the left of the chart and select “\nShow all symbols\n” in the window that appears. When the list of instruments expands, select the financial instruments with a suffix that matches your account type.\nWhen changing your account type in the mobile version of the trading platform, click on the plus sign at the top right corner of the “Quotes” section, select desired trading instruments and add instruments with the suffix that corresponds to your account type in the “Add symbol” window that opens\nSuffixes to trade currency pairs and metals in the\nMetaTrader 4 platform\n:\nSuffix «b» on ECN accounts, e.g. EURUSDb.\nNo suffix on Standard accounts, e.g. EURUSD.\nSuffixes to trade currency pairs and metals in the\nMetaTrader 5 platform\n:\nSuffix «b» on ECN accounts, e.g. EURUSDb.\nSuffix «zero» on Zero accounts, e.g. EURUSDzero.\nNo suffix on Standard accounts, e.g. EURUSD."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/what-is-a-trailing-stop/",
+        "title": "What is a trailing stop?",
+        "content": "When you place a “trailing stop” order (for X points), the trading platform does not take any action until the position becomes profitable by X points (the specified trailing stop value). After that, the terminal places Stop Loss at X points from the current price (in this case, at the break-even level). When a quote where the distance between the current price and the Stop Loss level exceeds X points is received, the trading terminal sends an instruction to change the stop order at a distance of X points from the current price. That is, Stop Loss trails after the current price at a distance of X points. Thus, “trailing stop” is a specific algorithm for managing Stop Loss orders.\nIt’s worth noting that a “trailing stop” is an internal function of the trading platform and works only when your trading terminal is running and connected to our server via the Internet. If you set a “trailing stop” and then turn off the terminal, the server will use the last Stop Loss value."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/what-is-stop-loss-s-l-and-take-profit-t-p/",
+        "title": "What is Stop Loss (S/L) and Take Profit (T/P)?",
+        "content": "Stop-loss is a type of a limit order that can be placed when opening a trade. The purpose of this order is to limit potential losses. That is, when a certain quote reaches the stop loss value, your position will be automatically closed with a loss or with a profit, if the stop-loss order was moved either to zero or to the positive value after the price managed to move towards the position opening price.\nTake profit is an order similar to a stop loss, but exactly the opposite. That is, your position will be automatically closed when the quote reaches the order value in order to fix the profit."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/what-is-the-maximum-deviation-from-the-quoted-price-and-what-is-this-function-used-for/",
+        "title": "What is the maximum deviation from the quoted price, and what is this function used for?",
+        "content": "The maximum deviation is the value in points that represents the allowed price deviation. Activating the function of maximum deviation from the quoted price in the trading platform means that the trader automatically agrees to a new price when opening an order if it differs from the current price by less than the specified number of points. This function is used in the instant execution mode and is useful in a turbulent market when the prices are highly volatile.\nDuring strong market movements or server overload, it can be difficult to place an order. To save yourself some time, you can use the “Enable maximum deviation from quoted price” function. Otherwise, if the price changes quickly at the time of placing the order, the server will set a requote, and the trader will be offered to open a trade at the new price available at the moment. And this can take some time and may deprive you of the opportunity to enter the market at the right time."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/what-is-the-maximum-volume-of-open-position/",
+        "title": "What is the maximum volume of open position?",
+        "content": "The maximum position volume for currency pairs is 1000 lots on Standard, Fixed and ECN accounts. For other groups of trading instruments, the maximum position size can be viewed in the instrument’s specification in the MetaTrader platform. When opening a new position, the maximum allowed volume may differ depending on the type of trading account."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/what-time-is-displayed-in-the-trading-platform/",
+        "title": "What time is displayed in the trading platform?",
+        "content": "The server time is displayed in the “Market Watch” window. Between the last Sunday of October and the last Sunday of March, it corresponds to the GMT+3 time zone. The rest of the time, it corresponds to the GMT+2 time zone."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/where-can-i-download-the-trading-platform/",
+        "title": "Where can I download the trading platform?",
+        "content": "You can download the trading platform or the application depending on your device by the following links:\nMetaTrader 4\nMetaTrader 5\nIf you don’t have an account yet, you can download the AMarkets’ application in\nGoogle Play\nor\nApp Store\nand trade on a demo account or a live account directly from the app."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/where-can-i-view-my-account-balance-and-trading-history-in-the-mt4-mt5-platform/",
+        "title": "Where Can You View Account Balance and Trade History in MT4/MT5?",
+        "content": "All account information and trading history can be found in the Terminal (MT4) or Toolbox (MT5) window at the bottom of the screen. At the bottom of this window, you will find several tabs:\nTrade. Displays your account balance, equity, used margin, free margin, margin level, as well as all open positions and pending orders.\nAccount History (History for MT5). Provides detailed information about all executed orders, including date and time, order type, lot size, instrument, opening price, Take Profit and Stop Loss levels, closing price, swaps, and profit.\nJournal. Contains a log of all activities performed in the MT4/MT5 terminal, along with their timestamps."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/which-trading-platforms-are-available-to-amarkets-clients/",
+        "title": "Which trading platforms are available to AMarkets’ clients?",
+        "content": "Our company offers its clients two of the most reliable and popular trading platforms – MetaTrader 4 and MetaTrader 5."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/why-there-are-different-suffixes-for-currency-pairs-and-metals-at-amarkets/",
+        "title": "Why are there different suffixes for currency pairs and metals at AMarkets?",
+        "content": "This video tells you why there are different suffixes for currency pairs and metals at AMarkets."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/why-did-the-modify-button-become-inactive-when-i-tried-to-set-stop-loss-or-take-profit-for-an-already-open-position/",
+        "title": "Why did the “Modify” button become inactive when I tried to set Stop Loss or Take Profit for an already open position?",
+        "content": "The reason why the “Modify” button becomes inactive when you are trying to set Stop Loss or Take Profit levels for an already open position is that you may have placed these levels too close to the current price on a Fixed account and on a Standard account with Instant Execution. It can also mean that you have set the levels incorrectly in relation to the current price.\nPlease note that for short positions (sell orders), Stop Loss levels must be set above the market price and Take Profit levels – below the current market price."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/why-do-different-brokers-provide-slightly-different-quotes/",
+        "title": "Why do different brokers provide slightly different quotes?",
+        "content": "The Forex market is a global decentralized, over-the-counter market. This means that there’s no single or unified platform (exchange) where all brokers could carry out their transactions. There’s simply no “one official price” from a central source for any financial instrument. However, it’s worth noting that these differences in quotes reported by different dealers are slight. It happens because brokers obtain quotes from various banks. Some brokers mix several quotes streams from different liquidity providers, which leads to minor differences. If we take the EUR/USD currency pair for an example, the difference usually doesn’t exceed 1-2 pips"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/trading/trading-platforms-metatrader-4-5/why-has-my-account-history-disappeared/",
+        "title": "Why has my account history disappeared?",
+        "content": "If the account history has disappeared, you need to do the following:\nRight-click on the “Account history” tab and in the menu that appears, select “All history”. You can also select history for any specific period."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/",
+        "title": "Copy trading",
+        "content": "What is Copy trading?\nСopy trading - what is it?\nCopy trading advantages\nTerms and definitions\nCopy trading for investors\nHow to invest in a strategy using a promotional code\nHow to stop copying a Strategy?\nHow to invest?\nHow to log in to the copy trading platform?\nDeposit and withdrawal of funds\nSee all articles (20)\nCopy trading for traders\nHow is the strategy's profitability chart plotted?\nHow to create and top up my strategy?\nWhat is Profit Factor\nHow to hide a strategy from the Leaderboard?\nHow to set a minimum deposit for investors?\nSee all articles (16)"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-investor/",
+        "title": "Copy trading for investors",
+        "content": "How to invest?\nHow to stop copying a Strategy?\nHow to invest in a strategy using a promotional code\nHow to log in to the copy trading platform?\nDeposit and withdrawal of funds\nHow to Open a Copy Trading Account as an Investor and Start Investing?\nFunding an investment\nInvesting in strategies\nWhat is the Loss Limit and How Does It Work?\nUnsubscribing your investment from the strategy\nWhere can I copy the signals from?\nInvestment Profile\nWhy can’t I see any information on my Investment?\nMaximum Leverage and Margin Requirements\nHow do I know if my positions have been copied?\nWhich profit is indicated in \"My Investment\" column in the \"Investments\" section?\nHow will the trades be copied if I set the Factor parameter as an Investor?\nPartial Withdrawal from an Investment\nDoes the Investor pay any fees for copying trades?\nStop Out"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-investor/deposit-and-withdrawal-of-funds/",
+        "title": "Deposit and withdrawal of funds",
+        "content": "The process of deposit and withdrawal of funds is the same as for the regular trading account at AMarkets. For more detailed information\nclick here\n.\nTo start investing, you need to fund your copy trading payment account through an internal transfer or any payment method available in the Personal Area. Next, transfer funds from your payment account to the investment account in the copy trading platform – “My Accounts” – “Deposit”.\nTo withdraw funds from the investment account, you must transfer them to a payment account in the Copy trading system. After that, you need to make an internal or external transfer in your AMarkets Personal Area.\nPlease note that you can withdraw from your copy trading investment account only those funds that are not involved in the investment process and are held as free margin."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-investor/does-the-investor-pay-any-fees-for-copying-trades-in-ramm/",
+        "title": "Does the Investor pay any fees for copying trades?",
+        "content": "According to the\nTrading Terms and Conditions\n, an Investor may also be charged transaction fees in addition to the Trader’s fee paid to a Trader.\nFor Commodities and Bonds, the commission is $10 per 1 lot.\nFor Stocks, commission is 0.1% per 1 lot.\nFor ECN accounts, the half-turn rate (one side of a trade) for trading currencies and metals is $2.5 per lot.\nIf a Trader has an ECN account, a commission of $2.5/lot per side will be charged for transactions with currency pairs and metals. Commission for both sides is charged immediately after the trade is placed. For example, the Investor copied 0.05 lot of XAU/USD (gold). Commission on gold is $2.5/lot per side. Thus, when opening a transaction, the Investor will be charged: ($2.5 * 0.05) * 2 = $0.25"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-investor/funding-an-investment/",
+        "title": "Funding an investment",
+        "content": "You can fund your Investment using your payment account in the Copy trading platform. Funds are transferred from your payment account to the Investment instantly.\nTo fund your Investment, go to the Copy trading platform from your AMarkets Personal Area. In the “My Accounts” section, select the desired investment account. Next, go to the “Deposit” section. Indicate the desired amount within the available balance on your payment account and click “Deposit”.\nIf the Investor subscribes to a Strategy, and the Trader has open transactions within this Strategy, these transactions will be proportionally copied to the Investor’s account at current market prices."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-investor/how-do-i-know-if-my-positions-have-been-copied/",
+        "title": "How do I know if my positions have been copied?",
+        "content": "To view the current status of positions opened for your Investment in the Copy Trading service, navigate to the “My Accounts” section, select the desired Investment account, and go to the “Trading Report” section by clicking on the corresponding icon located to the right of your Investment. There, you can view open positions for your Investment."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-investor/how-to-log-in-to-the-ramm-platform/",
+        "title": "How to log in to the copy trading platform?",
+        "content": "Go to your AMarkets\nPersonal area,\n, open the “Copy trading” section and click “Go to platform”. The system will automatically log in to your account and redirect you to the Copy Trading platform.\nIf automatic login to the platform didn’t work, enter your login (account number) and password manually. Your login details were sent to your email address, indicated during registration of your copy trading account."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-investor/how-to-open-a-ramm-account-as-an-investor/",
+        "title": "How to Open a Copy Trading Account as an Investor and Start Investing?",
+        "content": "If you do not yet have an AMarkets account, you’ll first need to fill out the form on the homepage and click the Open Account button.\n1. If you already have an AMarkets account, go to the Copy Trading section and click Create an account in your AMarkets account. A payment account will be automatically created for accessing the copy trading platform and for deposit/withdrawal operations.\n2. Once the payment account is opened, an investment account will also be automatically created for you. In the Investor section, you can browse the available strategy rankings.\n3. Top up your payment account directly or via an internal transfer from other accounts, then click Copy Trading. Go to My Accounts, select your investment account, click Deposit, and enter the deposit amount.\n4. Next, navigate to Copy Trading => Strategy Rating, choose a strategy and click Invest. Review the strategy offer, confirm that you have read the terms of the copy trading service, and click Invest.\nAfter investing, you can adjust the copy ratio and set a loss limit in Copy Trading => My Accounts => My Investments. Select the investment, choose Investments, click on “…” and choose Edit Values to change the parameters. Don’t forget to save the changes.\nYou can monitor your investment statistics in the Statistics subsection."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-investor/how-will-the-trades-be-copied-if-i-set-the-factor-parameter-as-an-investor/",
+        "title": "How will the trades be copied if I set the Factor parameter as an Investor?",
+        "content": "When copying trades, the volume calculation takes into account both the Copy ratio and the size of the Trader’s and Investor’s equity.\nImagine that the Trader’s equity is 1,000 USD, while the Investor’s equity is 300 USD.\nIf the Investor copies the Trader’s strategy using a standard copy ratio “1”, then a 1 lot trade will be copied to the Investor’s account as 0.3 lots.\nIf the Investor sets the copy ratio value at “2”, then the trade will be copied with a volume of 0.6 lots, and if the copy is “0.5”, the volume of the copied trade will be 0.15 lots.\nIf the equities of the Trader and Investor are equal, then the volume of copied transactions with the standard copy ratio “1” will be equal to the volume in the Trader’s account."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-investor/investing-in-strategies/",
+        "title": "Investing in strategies",
+        "content": "You can invest in any strategy available in the Сopy Trading platform’s Strategy rating.\nTo start investing, you need to:\nFund your payment account directly or through an internal transfer from other accounts in your AMarkets Personal Area.\nLog in to the Copy Trading platform and go to the “My Accounts” section.\nSelect an investment account and replenish it by transferring the desired amount from your payment account.\nSelect a strategy from the Strategy Rating in the Copy Trading platform, click “Invest”, read and accept the Terms of service and click “Invest in a strategy”.\nThe desired amount is then transferred from your payment to your investment account. No one except you has access to your Investment. You can invest in different strategies. For this, you need to open a separate investment account for each Strategy in the Copy Trading platform.\nThe copying process will start immediately after investing. The Strategy’s current positions will be proportionally copied to the Investor’s account at current market prices. Therefore, you can choose the optimal moment to start investing.\nAfter you start investing, you can set the copy ratio and loss limit parameters in the “My Accounts” – “Investments” section of the Copy Trading service. Before adjusting the parameters, make sure that you’ve selected the desired investment account. By default, the copy ratio is set at 1, and the loss limit is 0 USD.\nThe Copy Trading platform will automatically select the volume of copied positions, proportionally to the size of your Investment’s equity and taking into account the copy ratio. The bigger your Investment, the greater accuracy is achieved. However, even small investments are guaranteed to get at least a minimum volume allowed by the broker.\nThe minimum position volume an Investor can copy is 0.01 lot."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-investor/investment-profile/",
+        "title": "Investment Profile",
+        "content": "After subscribing to a Strategy, you can adjust the risk ratio and set a loss limit for your Investment. Here’s how:\nGo to the “Copy Trading” – “My Accounts” section.\nSelect the Investment you want to adjust.\nIn the “Investments” subsection, locate the “Status” column and click on the ellipsis (…) icon next to it.\nChoose “Edit values” from the dropdown menu.\nModify the risk ratio and loss limit to your preference.\nOnce you’ve made the desired changes, make sure to save them.\nBy default, the risk ratio is set to 1, and the loss limit is 0 USD.\nRisk Ratio – allows you to adjust the level of risk associated with copying a Strategy. For instance, a risk ratio of 2 means copying with a return (and risk) twice as high as the selected Strategy.\nLoss Limit – acts as a protective threshold for your Investment. It represents the portion of your Investment in USD that you can afford to lose. The Trader’s Strategy will be copied until the total loss incurred by the Investor (for both open and closed positions, as well as commission fees paid to the Trader) reaches the Loss Limit level. At this point, all of the Investor’s transactions will be automatically closed at market prices, and the Investment will be unsubscribed from the Strategy. The Investor can reactivate the unsubscribed Investment by first resetting the Loss Limit value. Alternatively, they can choose to start copying another Strategy.\nThe Loss Limit serves as a signal to stop investing. It’s important to note that the actual loss on the investment account may differ from the amount specified in the loss limit parameter, as it depends on the prices at which positions in the investment account were closed."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-investor/maximum-leverage-and-margin-requirements/",
+        "title": "Maximum Leverage and Margin Requirements",
+        "content": "The maximum leverage available for copying in strategies is 1:500.\nIf there’s not enough free margin to copy a trade from the Strategy to the Investor’s account, the trading signal will be skipped and the position will not be copied."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-investor/stop-out/",
+        "title": "Stop Out",
+        "content": "An Investment may be closed by Stop Out. It’s a forced closure of open positions without the consent and any prior notice to an Investor if the Investment’s equity to margin ratio expressed as a percentage falls below the Stop Out level.\nThe Stop Out value for the Investment is set at 20%.\nIf the Loss Limit level is reached, all Investor’s positions will be closed at market prices. The financial result recorded after the Loss Limit was reached may differ from the initial value specified by the Investor."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-investor/closing-an-investment/",
+        "title": "Unsubscribing your investment from the strategy",
+        "content": "You can unsubscribe your Investment from the Strategy at any time. When an investment is being unsubscribed, all its open positions are closed at the current market prices. The Trader’s fee is calculated and paid. After that, the money from your Investment is transferred to your payment account.\nIf an Investor unsubscribes from a Strategy that has open positions on currently non-tradable instruments\n(i.e., during the weekend, or holiday), these positions will be closed at current market prices once trading is resumed.\nOnly then will the Investment be actually unsubscribed from the Strategy.\nThe closure of active positions of an investment is performed at market prices at the time of investment liquidation. The actual investment amount, calculated at current prices at the time of closing, may slightly differ from the amount displayed on the website. The reason is that the latter is based on indicative quotes received when you refresh the page.\nYou can reactivate a previously unsubscribed Investment in the same Strategy by clicking on “…” and then selecting “Subscribe” in the Copy Trading service, located in the “My Accounts” > “Investments” > “Account details” section."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-investor/where-can-i-copy-the-signals-from/",
+        "title": "Where can I copy the signals from?",
+        "content": "You can copy signals from any live account, opened in the MetaTrader 5 platform"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-investor/which-profit-is-indicated-in-my-investment-column-in-the-investments-section/",
+        "title": "Which profit is indicated in “My Investment” column in the “Investments” section?",
+        "content": "This value reflects the final financial result, taking into account all closed and open positions."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-investor/why-cant-i-see-any-information-on-my-investment/",
+        "title": "Why can’t I see any information on my Investment?",
+        "content": "Information on your Investment will appear as soon as the Trader opens new trades in his Strategy."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-trader/",
+        "title": "Copy trading for traders",
+        "content": "How is the strategy's profitability chart plotted?\nHow to create and top up my strategy?\nWhat is Profit Factor\nHow to hide a strategy from the Leaderboard?\nHow to set a minimum deposit for investors?\nWhat is a promotional offer?\nHow is the maximum drawdown for a strategy calculated?\nHow is a strategy's ranking on the Leaderboard determined?\nStrategy archiving\nWhich platform do Traders use for trading?\nPublication in the Rating\nWhich strategies get rated?\nInvestments in your strategy\nMonitor investments in your strategy\nAccrual and payment of a trader's fee\nTrader's fee"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-trader/accrual-and-payment-of-a-traders-fee/",
+        "title": "Accrual and payment of a trader’s fee",
+        "content": "Trader’s fees are paid on the first day of the month, following the reporting one. The platform calculates the profit of each of your Investors and transfers the commission to your payment account in the Copy Trading service.\nInvestors pay Trader’s fees for copying strategies based on the high-water mark principle, i.e., only if an Investor’s profit constantly grows and exceeds the previous high-water mark. If, according to the results of the reporting period, the Strategy is unprofitable, the Investor won’t pay the Trader’s fee until profits generated in the subsequent trading periods exceed the Investor’s losses.\nTo view your rewards earned on the Copy Trading platform, go to the “My Accounts” section, select your Strategy, and click on the “Fee Payments” icon next to your Master account."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-trader/investments-in-your-strategy/",
+        "title": "Investments in your strategy",
+        "content": "New investments in your strategy don’t require any changes in trading from you. The platform will automatically calculate the necessary trading volumes for each of your investors. The creation of new investments and the closure of existing ones is fully automated and doesn’t require any actions from you. You can continue trading as you did before while getting additional profit from your Investors."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-trader/monitor-investments-in-your-strategy/",
+        "title": "Monitor investments in your strategy",
+        "content": "In the Copy Trading service, go to the “My accounts” section and select the required strategy account from the list. A page will open, where you will see a complete list of your Investors."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-trader/publication-in-the-rating/",
+        "title": "Publication in the Rating",
+        "content": "All newly created strategies are automatically added to the\nStrategy Rating\n. Other platform users will be able to see the statistics of your Strategy and may choose to invest in it.\nThe publication doesn’t mean that other users will see details of your trading transactions. They will see the strategy statistics only."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-trader/what-is-the-process-of-automatic-strategy-archiving/",
+        "title": "Strategy archiving",
+        "content": "A Strategy will be archived if:\nno trading or non-trading operations have been performed in the account within 90 days,\nthere are no open orders and funds in the account.\nIf a Strategy is archived, all Investments subscribed to this Strategy will be automatically closed. The remaining funds in the investments will be transferred back to the investors’ payment accounts."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-trader/traders-fee/",
+        "title": "Trader’s fee",
+        "content": "The Trader receives a commission (i.e., Trader’s fee) when Investors copy his Strategy in the Copy trading platform.\nTrader’s fee – is a percentage of the Investor’s profit, paid to a Trader for investing in his Strategy and copying its trades.\nThe calculation of the Trader’s fee is based on the high-water mark principle, i.e., only if an Investor’s profit constantly grows and exceeds the previous high-water mark. If, according to the results of the reporting period, the Strategy is unprofitable, the Investor won’t pay the Trader’s fee until profits generated in the subsequent trading periods exceed the Investor’s losses.\nTrader’s fees are calculated and paid automatically on the first day of the month, following the reporting one, when the Investor unsubscribes from a Strategy or withdraws part or all of the funds from the Investment. Strategy statistics displayed on charts don’t include the Trader’s fee.\nThe Trader’s fee cannot be less than 0.01 USD."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-trader/which-platform-do-traders-use-for-trading/",
+        "title": "Which platform do Traders use for trading?",
+        "content": "For each Trader’s strategy, a separate trading account is created in MetaTrader 4 platform."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/for-trader/which-strategies-get-rated/",
+        "title": "Which strategies get rated?",
+        "content": "Strategy rating contains a list of all strategies created by AMarkets Traders in the Copy Trading service. The strategies are sorted by profitability in descending order."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/what-is-copytrading/copytrading-advantages/",
+        "title": "Copy trading advantages",
+        "content": "Capital protection\nFair and honest fees: pay for performance\nInstant withdrawal of funds\n1. Capital protection\nThe copy trading service pays special attention to capital protection and risk management:\nWhen investing in a strategy, the funds remain in your investment account. No one except yourself will be able to withdraw or transfer funds from your account. As an investor, you maintain full control of your Investment – you can keep track of your account balance, adjust the loss limit and copy ratio parameters or close the Investment at any time.\nYour account is protected against unexpected drops in profitability. The “Loss limit” parameter indicates the maximum amount in USD you don’t want to lose if the trading result of the Strategy is unfavorable.\nFor example, if you set the Loss limit at 500 USD, the Trader’s Strategy will be copied to your account until your total loss (on open and closed positions) exceeds 500 USD. If the Investment reaches its Loss limit level, all positions will be closed at current market prices, and the Investor’s account will be automatically unsubscribed from the Strategy. The Investor can reactivate the Investment by first resetting the Loss Limit value or start copying another Strategy.\nLoss limit limits your risks but doesn’t limit your profits.\n2. Pay for performance\nInvestors pay Trader’s fees for copying strategies based on the high-water mark principle, i.e., only if an Investor’s profit constantly grows and exceeds the previous high-water mark. If, according to the results of the reporting period, the Strategy is unprofitable, the Investor won’t pay the Trader’s fee until profits generated in the subsequent trading periods exceed the Investor’s losses. All copy trading fees are displayed in the Strategy description, and Investors can see them before they start copying the Strategy.\n3. Instant deposit and withdrawal of funds\nIn the copy trading service, you can deposit and withdraw funds from the Strategy instantly, at any time. When an Investor subscribes or unsubscribes from the Strategy, it does not affect the results of the others."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/what-is-copytrading/terms-and-definitions/",
+        "title": "Terms and definitions",
+        "content": "Trader\n– an AMarkets’ client who has created at least one strategy in the copy trading service and is trading in MetaTrader 4 platform using the trading account connected to this strategy.\nInvestor\n– an AMarkets client, investing in Traders’ strategies in the Copy Trading service.\nInvestment\n(Investment in a strategy) – a special account of the Investor, intended for copying trades of the selected Strategy.\nStrategy\n– a Trader’s account for self-trading created by the Trader to send signals to attract investments.\nStrategy rating\n– a list of all strategies created by Traders in the Copy Trading service, sorted by profitability in descending order. The rating allows Investors to view the statistics on different strategies and select a suitable strategy to invest in."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/copytrading/what-is-copytrading/what-is-copytrading/",
+        "title": "Сopy trading – what is it?",
+        "content": "Copy trading is an investment service that allows investors to earn income in the financial markets by following the strategies of experienced traders and copying their trades. Professional traders, in their turn, profit by earning commission from using Strategies.\nCopy trading features:\nReliable and user-friendly interface\nAbsolute accuracy of copying\nCapital protection from unexpected drops in profitability\nFair and transparent remuneration schemes\nThe service is suitable for both experienced investors and those just starting to make their first profits in the financial markets. You don’t need any special knowledge – the service allows you to earn in financial markets without the need to become an expert in trading.\nThe Copy trading service provides unlimited opportunities for experienced traders, who can earn commission by allowing investors from all over the world to copy their strategies."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/expert-advisors/",
+        "title": "Expert advisors",
+        "content": "What is an Expert Advisor?\nHow to set up an Expert Advisor?\nHow to Install an Expert Advisor in MetaTrader 5?\nHow to Test an Expert Advisor?\nIf the EA comes with indicators, should I attach them to the chart too?\nCan I run two different Expert Advisors on one account simultaneously?\nCan I trade manually on an account where the EA is running?\nCan I close the orders opened by the EA manually?\nWill my Expert Advisor keep running if I close the trading platform or shut down my computer?\nIf I restart my computer and open the trading platform again, will the EA keep working, or do I need to re-configure it?\nIf I attached an EA to the 1-minute chart and then switched to look at the 5-minute chart, will the EA start working on the 5-minute chart too?"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/expert-advisors/can-i-close-the-orders-opened-by-the-ea-manually/",
+        "title": "Can I close the orders opened by the EA manually?",
+        "content": "Yes, you can. But keep in mind that not all robots recognize the manual closure of an order. After closing a trade manually, the advisor can reopen this trade."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/expert-advisors/can-i-run-two-different-expert-advisors-on-one-account-simultaneously/",
+        "title": "Can I run two different Expert Advisors on one account simultaneously?",
+        "content": "Yes. A separate chart window should be open for each Expert Advisor, and the EAs should have different magic numbers."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/expert-advisors/can-i-trade-manually-on-an-account-where-the-ea-is-running/",
+        "title": "Can I trade manually on an account where the EA is running?",
+        "content": "Yes. The Expert Advisor will not modify any of your orders."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/expert-advisors/how-to-set-up-an-expert-advisor/",
+        "title": "How to set up an Expert Advisor?",
+        "content": "Before you start using an Expert Advisor, you need to configure it first. The parameters are common for all EAs. They are set in the client terminal settings window. The Client Terminal window can be opened by the “\nTools – Settings\n” menu command or using keyboard accelerators Ctrl+O. To set up the parameters of your Expert Advisor, select the “\nExpert Advisors\n” tab."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/expert-advisors/if-i-restart-my-computer-and-open-the-trading-platform-again-will-the-ea-keep-working-or-do-i-need-to-re-configure-it/",
+        "title": "If I restart my computer and open the trading platform again, will the EA keep working, or do I need to re-configure it?",
+        "content": "In this case, the EA will continue its work without any problems. But if a signal to open a position is received when the computer is rebooting, the Expert Advisor can miss it because it hadn’t been running at the time the signal appeared."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/expert-advisors/what-is-an-expert-advisor/",
+        "title": "What is an Expert Advisor?",
+        "content": "An Expert Advisor (EA) or a trading robot is a piece of software designed specifically for automated trading. This program performs various actions in the trading platform at the request of a trader without his direct involvement. The Expert Advisor automatically tracks distinctive trends at a certain point in time using trading indicators or other signals. The advisor analyzes and compares various factors and conditions. Based on this analysis, the EA then opens a buy or sell trade."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/tutorial/",
+        "title": "Getting Started",
+        "content": "Information about the Company\nHow do you achieve such a high order execution speed?\nWhere do you keep client funds?\nIf I make one million dollars, where will you get the money to pay me?\nIs AMarkets a Regulated Broker?\nHow many years does AMarkets exist?\nSee all articles (6)\nFirst steps in AMarkets\nWhat Steps Need to Be Taken After Registration?\nHow to start trading: Connecting to a trading account, opening and closing trades\nTrading with AMarkets: how to get started\nHow to verify your identity with AMarkets\nHow to verify a payment method?\nSee all articles (8)"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/tutorial/first-steps-in-amarkets/start-trading-right-now/",
+        "title": "How to start trading: Connecting to a trading account, opening and closing trades",
+        "content": "After installing MetaTrader and depositing funds into your trading account with AMarkets, you’re ready to make your first trade.\nTo get started, follow these steps:\nConnect to your trading account via the MetaTrader platform.\nSet up your list of trading instruments\nCalculate the margin required to open a trade\nCheck the trading hours for the instruments you’re interested in\nPlace your first trade in the financial markets\nConnecting to a trading account\nAMarkets clients have access to various versions of the MetaTrader trading terminal. We’ve prepared several training videos to guide you through connecting to your AMarkets trading account.\nMetaTrader for desktop PC\nInstalling MetaTrader and connecting to a trading account"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/tutorial/first-steps-in-amarkets/how-to-verify-a-payment-method-in-your-personal-area/",
+        "title": "How to verify a payment method?",
+        "content": "To deposit funds into your AMarkets trading account, you must complete the verification of your personal information. However, to withdraw funds, you must also verify your payment method.\nImportant: Before making a withdrawal, all payment methods used for deposits must be verified.\nFor step-by-step guidance, you can read the instructions below or watch our\nvideo tutorial\n.\nHow to verify a payment method\nPhysical bank card verification\nVirtual bank card verification\nPerfect Money account verification\nVolet account verification\nPhysical bank card verification\nTo verify your bank card quickly and successfully, follow these steps:\n1. Take a clear photo of your physical card\n(not a scan or copy)\n.\nThe first 6 digits and the last 4 digits of the card number must be visible on both the front and back.\nThe middle digits should be covered with paper or an editing tool. The embossed (raised) card number on the back must also be covered.\nThe CVV code must be covered.\nAll information on the card must be clearly legible.\nThe card’s expiration date must be visible and valid.\nThe card must not be cropped in the photo.\nPlease note: Third-party bank cards cannot be verified. The name on the card must match the name in your AMarkets account.\n2. Upload the photos in the “Payment method verification” section of the “Finance” menu.\n3. If your card does not display your name or the name is hard to read, you must also upload one of the following:\nA bank certificate with an official bank seal, showing your name and card number.\nA screenshot from your online banking account displaying your name and the last 4 digits of the card number.\nVirtual bank card verification\nTo verify a virtual bank card:\n1. Take a screenshot from your banking app or personal account. The screenshot must display:\nThe last 4 digits of the card number.\nYour full name.\nThe expiration date of the card.\nA note indicating that your card is virtual.\nAlternatively, you can upload a bank certificate confirming your ownership of the virtual card. The certificate must include:\nYour full name.\nThe card number.\nThe expiration date.\nA bank seal.\nImportant: Third-party virtual cards cannot be verified. The name on the card must match your AMarkets account details.\n2. Upload the screenshot or certificate to the “Finance” -> “Payment method verification” section and click “Submit.”\nPerfect Money account verification\n1. Log in to your account using your username and password. Then follow\nthis link\n. Go to the “My Account” tab. Ensure that your full name, account verification status, and account numbers are visible.\n2. Take a screenshot of this page using the Print Screen button or the “Scissors” tool and save it to your computer.\n3. Next, follow the\nlink\nand navigate to the “Settings” section, where you can view your personal details, including your full name, email, and phone number. This information must match the details in your AMarkets account (Personal Area).\n4. Take a screenshot of this page as well and save it to your computer.\n5. Upload both screenshots in the “Finance” -> “Payment method verification” section and click “Submit.”\nImportant: To complete the verification successfully, we require screenshots of both the “My Account” and “Settings” tabs. This allows us to verify your identity based not only on your full name but also on additional personal details such as your phone number, address, and email. Your Perfect Money account must be verified.\nVolet account verification\n1. Log in to your account using your username and password.\n2. Follow this\nlink\nand navigate to the “Personal info” section.\nEnsure your full name, address, phone number, email, verification status, and account numbers are visible. Your full name and phone number must match the details in your AMarkets account.\n3. Take a screenshot of this tab using the Print Screen button or “Scissors” tool and save it on your computer.\n4. Upload the screenshot in the “Payment method verification” section of the “Finance” menu."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/tutorial/first-steps-in-amarkets/how-to-verify-your-identity-with-amarkets/",
+        "title": "How to verify your identity with AMarkets",
+        "content": "Before you can start trading with AMarkets, you need to complete the personal data verification process. You can follow the steps outlined in this article or watch the video tutorial:"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/tutorial/first-steps-in-amarkets/how-to-get-started/",
+        "title": "Trading with AMarkets: how to get started",
+        "content": "Starting your trading journey with AMarkets is simple. Here’s a simple guide to walk you through the process:\nStep 1: Complete registration and open an AMarkets trading account\nStep 2: Verify your personal information\nStep 3: Fund your trading account\nStep 4: Choose your trading platform\nStep 5: Start trading\nStep 1. Complete registration and open an AMarkets trading account\nTo become an AMarkets client and access financial markets, you first need to register an AMarkets account (Personal Area) on the\nAMarkets website\n. Simply provide your valid email address and phone number.\nFor detailed guidance, check out our article:\nHow to open a trading account with AMarkets\nor watch our step-by-step video tutorial:\nHow to open a live trading account"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/tutorial/information-about-the-company/",
+        "title": "Information about the Company",
+        "content": "How do you achieve such a high order execution speed?\nWhere do you keep client funds?\nIf I make one million dollars, where will you get the money to pay me?\nIs AMarkets a Regulated Broker?\nHow many years does AMarkets exist?\nPersonal data security tips"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/tutorial/information-about-the-company/how-do-you-achieve-such-a-high-order-execution-speed/",
+        "title": "How do you achieve such a high order execution speed?",
+        "content": "The highest order execution speed (0.03 seconds) was made possible thanks to the use of No Dealing Desk technology, the placement of trading servers in one data center with liquidity providers and the utilization of advanced order routing technologies."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/tutorial/information-about-the-company/how-many-years-does-amarkets-exist/",
+        "title": "How many years does AMarkets exist?",
+        "content": "We have been providing brokerage services since 2007."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/tutorial/information-about-the-company/if-i-make-one-million-dollars-where-will-you-get-the-money-to-pay-me/",
+        "title": "If I make one million dollars, where will you get the money to pay me?",
+        "content": "Over the years, there have been many cases when clients made big profits and requested to withdraw them. We were able to settle accounts with our clients thanks to a risk hedging system, according to which, trades exceeding certain volumes are automatically routed to our liquidity providers.\nInteracting with various counterparties, AMarkets can execute trades of virtually any volume, and therefore withdraw profit of any size."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/tutorial/information-about-the-company/personal-data-security-tips/",
+        "title": "Personal data security tips",
+        "content": "Accelerating growth of digital services driven by the global situation has contributed to the rapid spread of fraudulent activity and phishing attacks. Digital fraudsters often impersonate company employees to steal personal data or login credentials.\nAMarkets values every client and strives to ensure maximum data security. To avoid becoming a victim of fraud, please familiarise yourself with the information below:\nInteractions\nbetween clients and company specialists take place only through official communication channels, which can be viewed in the Contacts section on the company’s website. Welcome letters and marketing emails sent to clients after registering a trading account also contain the company’s contact information.\nConfidentiality.\nUnder no circumstances the AMarkets employees will ask you to provide a full credit card number, CVC and CVV codes, access codes to online banking or verification codes to confirm any transactions, passwords to trading accounts and Personal area, and other confidential information.\nLinks to external resources.\nAMarkets employees do not send links to external resources to fund a trading account. The company’s policy does not allow p2p payments (money transfers between individuals). The link can only lead a client to the corresponding page of their Personal area.\nPhishing\nis the distribution of emails/messages in instant messengers or social networks that contain malicious links or files aimed at stealing your personal information. The company’s specialists can share links to third-party websites in their messages, only if this is a secure link that will take you to a news portal or a promotion landing page. To avoid becoming a victim of a phishing attack, please observe the following rules:\nCheck\nthe URL for spelling and grammatical errors (missing characters, additional special characters, Latin letters replaced with the Cyrillic letters, etc.). An example of a working domain name –\nhttps://www.amarkets.com/\n. An example of a domain name scam – “amarekts.com”.\nKeep\nyour operating system and antivirus software up to date. Make sure you always use the latest versions. Regularly scan your device for viruses.\nAvoid\nusing public WiFi networks to access online and mobile banking, as well as other financial services.\nWhat to do if you’ve been scammed\nor suspect fraud?\nIf you receive a message containing signs of a scam described above, please take a screenshot and save your contact information. Then block a sender and send the information to\nnotify AMarkets’ customer support\n.\nIf someone calls you, introducing themselves as an AMarkets employee and asks to provide your full credit card number, SMS code, access code to online banking, verification codes to confirm a transaction or passwords, you must immediately end the conversation, hang up, block the number and inform\nAMarkets’ customer support service\n.\nIf you suspect that fraudsters have managed to gain access to your account, immediately change your password and report fraud to\nAMarkets’ customer support\n."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/tutorial/information-about-the-company/where-do-you-keep-client-funds/",
+        "title": "Where do you keep client funds?",
+        "content": "AMarkets pays the utmost attention to the safety of its clients’ funds. Client funds are held separately from the company’s funds on segregated accounts in major European and American banks, as well as on the accounts of licensed liquidity providers."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/",
+        "title": "Is something not working?",
+        "content": "Account Opening\nI forgot my trading account password. How to recover it?\nThe Email with the Verification Code Was Not Received\nI Did Not Receive an SMS Message with the Verification Code\nI Can't Upload My Documents\nUnable to Log in to the AMarkets Account\nSee all articles (10)\nDeposit /Withdrawal/Finance\nI topped up my account, but I did not receive a bonus. What should I do?\nI transferred money to my account, but the funds haven’t been credited. What should I do?\nI Haven't Received My Withdrawn Funds\nUnable to Withdraw Funds\nDeposit Has Not Yet Been Credited to My Account\nSee all articles (10)\nTrading platforms / MetaTrader 4/5\nRequotes\nCan't Find the Required Instrument in the Web Terminal\nWhat to Do If I Can’t Close a Trade?\nWhy Does My Trading Account Show a Zero Balance Even Though I Have Funds?\nI Suspect that Someone Is Placing Trades on My Behalf\nSee all articles (24)\nVerification / Personal Data\nWhat is phone password?\nI did not receive an SMS verification code, what should I do?\nI entered the wrong email address during registration. How to change it?\nMy verification request hasn’t been processed within one business day. What should I do?\nMy verification documents aren’t uploading. What should I do?\nAffiliate Program\nWhat should I do if a client hasn’t been automatically assigned to my partner group immediately after registration?\nExpert advisors\nMy Expert Advisor is not working. Why?\nI've installed an EA. It's already been a few hours, and it's not opening positions. What's wrong?\nI can’t change the EA settings. What am I doing wrong?\nWhy is the EA’s icon in the navigator window gray? Does it mean that it’s disabled?\nI’ve attached an Expert Advisor to the chart, but it’s not working. Why?"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/account-opening/",
+        "title": "Account Opening",
+        "content": "I forgot my trading account password. How to recover it?\nThe Email with the Verification Code Was Not Received\nI Did Not Receive an SMS Message with the Verification Code\nI Can't Upload My Documents\nUnable to Log in to the AMarkets Account\nI Can't Register an Account with AMarkets\nNot Receiving a Confirmation Email\nHow to Recover Your Personal Account Password?\nHow to Delete Your Personal Account?\nUnable to Upload a Document for Verification"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/account-opening/i-forgot-my-trading-account-password-how-to-recover-it/",
+        "title": "I forgot my trading account password. How to recover it?",
+        "content": "For the desktop browser: Go to\nMy Accounts\nsection of your Personal area, find the account you need and click\nOptions – Recover password\n.\nFor a web browser on a smartphone: Go to\nMy Accounts\nsection of your Personal area, find the account you need, tap on it to expand the account card, then tap\nRecover password\nbelow.\nFor AMarkets’ mobile application: Select the desired account and tap on it to go to the account card. Next, click\nSent by mail\nnext to\nPassword.\nIn all 3 cases, you will receive an email with a new password.\nIf you have any difficulties or you haven’t received an email with a new password, contact AMarkets customer support. In the message, please indicate your full name and wallet number."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/affiliate-program/",
+        "title": "Affiliate Program",
+        "content": "What should I do if a client hasn’t been automatically assigned to my partner group immediately after registration?"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/affiliate-program/what-should-i-do-if-a-client-hasnt-been-automatically-assigned-to-my-partner-group-immediately-after-registration/",
+        "title": "What should I do if a client hasn’t been automatically assigned to my partner group immediately after registration?",
+        "content": "If the client hasn’t performed any trading operations yet, send an email at\nsupport@amarkets.com\nindicating\n“The client wasn’t assigned to the partner group”\nin the subject line of the letter, and your full name and wallet number, as well as the client’s wallet number in the body of the letter.\nIf the client has already performed trading operations in his account, he will have to open a new account using the partner tag."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/deposit-withdrawal-finance/",
+        "title": "Deposit /Withdrawal/Finance",
+        "content": "I topped up my account, but I did not receive a bonus. What should I do?\nI transferred money to my account, but the funds haven’t been credited. What should I do?\nI Haven't Received My Withdrawn Funds\nUnable to Withdraw Funds\nDeposit Has Not Yet Been Credited to My Account\nUnable to Make a Deposit\nWhy Was My Deposit/Withdrawal Transaction Declined?\nWhy Was the Withdrawal Request Declined?\nUnable to Transfer Funds Between Accounts\nUnable to Deposit Funds into My Trading Account"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/deposit-withdrawal-finance/i-topped-up-my-account-but-i-did-not-receive-a-bonus-what-should-i-do/",
+        "title": "I topped up my account, but I did not receive a bonus. What should I do?",
+        "content": "To request the bonus, contact AMarkets customer support. Bonus funds will be credited within the next 24 hours."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/deposit-withdrawal-finance/i-transferred-money-to-my-account-but-the-funds-havent-been-credited-what-should-i-do/",
+        "title": "I transferred money to my account, but the funds haven’t been credited. What should I do?",
+        "content": "Make sure that the normal processing time for this particular payment system has passed. See the processing time for fund transfers\nhere\n.\nEmail your transfer receipt to\npayments@amarkets.com\n. Indicate “Payment wasn’t credited” in the subject line of the letter. In the body of the letter, specify the account number, payment method, date and the transfer amount.\nWait for the reply. Our specialists will address your issue within 1 business day.\nYou can also contact AMarkets customer support for a more prompt reply and a speedy resolution of your issue."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/expert-advisors/",
+        "title": "Expert advisors",
+        "content": "My Expert Advisor is not working. Why?\nI've installed an EA. It's already been a few hours, and it's not opening positions. What's wrong?\nI can’t change the EA settings. What am I doing wrong?\nWhy is the EA’s icon in the navigator window gray? Does it mean that it’s disabled?\nI’ve attached an Expert Advisor to the chart, but it’s not working. Why?"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/expert-advisors/i-cant-change-the-ea-settings-what-am-i-doing-wrong/",
+        "title": "I can’t change the EA settings. What am I doing wrong?",
+        "content": "You need to change the parameters of your Expert Advisor on the chart with the attached advisor, not in the Navigator window."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/expert-advisors/ive-installed-an-ea-its-already-been-a-few-hours-and-its-not-opening-positions-whats-wrong/",
+        "title": "I’ve installed an EA. It’s already been a few hours, and it’s not opening positions. What’s wrong?",
+        "content": "The Expert Advisor will open an order when suitable conditions for opening a position occur. You can move the EA to a smaller time frame and test it to make sure that the quality of signals remains at an acceptable level."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/expert-advisors/ive-attached-an-expert-advisor-to-the-chart-but-its-not-working-why/",
+        "title": "I’ve attached an Expert Advisor to the chart, but it’s not working. Why?",
+        "content": "Check the color of the Expert Advisor’s icon in the Navigator window. If it’s red, it means that using EAs is prohibited by the server. The “\nAuto trading\n” button on the toolbar should also be enabled. It enables/disables all EAs in the system. The EA’s status can be viewed on the chart. Just check the symbol in the upper right corner: smiley face – the expert is enabled and working, a sad smiley face – the EA is disabled and not managing trades, cross – EAs are prohibited. If the parameter “\nAllow live trading\n” is not enabled in the general settings of the advisor, then it will not perform any transactions on the trading account. It will only inform you about the possibility of opening a trade."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/expert-advisors/my-expert-advisor-is-not-working-why/",
+        "title": "My Expert Advisor is not working. Why?",
+        "content": "The most common reason why you fail to launch your Expert Advisor is its wrong configuration. Therefore, before launching or testing the Expert Advisor, make sure that you check all the settings. First, check whether the Expert Advisor file has been compiled, if the EA is allowed to trade independently, whether the button in the terminal has been pressed to enable the Expert Advisor, and also make sure that the code of the Expert Advisor is written correctly."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/expert-advisors/why-is-the-eas-icon-in-the-navigator-window-gray-does-it-mean-that-its-disabled/",
+        "title": "Why is the EA’s icon in the navigator window gray? Does it mean that it’s disabled?",
+        "content": "No, the Expert Advisor is active. It only means that you don’t have the original mql code. If you are not familiar with programming, it’ll make no difference to you. The EA will still work fine."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/trading-platforms-metatrader-4-5/",
+        "title": "Trading platforms / MetaTrader 4/5",
+        "content": "Requotes\nCan't Find the Required Instrument in the Web Terminal\nWhat to Do If I Can’t Close a Trade?\nWhy Does My Trading Account Show a Zero Balance Even Though I Have Funds?\nI Suspect that Someone Is Placing Trades on My Behalf\nAn Error Message \"Invalid trade volume\" Is Displayed\n\"Authorization failed\" Message\nI Can't Find the Installation Files for MT4/MT5 for macOS\n“Not enough money” Error\nThe Message \"Off quotes\" Is Displayed\nThe “Common error” Message\nThe Charts Display the \"Waiting for update\" Message\nTrades are not displayed on the chart\nOld Version of the Platform\nThe Market is Closed\nError Message: “Invalid account”\nThe \"New order\" button is inactive\nError Message: \"Trading has been disabled\"\n\"No Connection\" Error\nMetaTrader shows unknown characters and symbols instead of my language\nI can’t download the platform from your website. What should I do?\nI can’t log into the platform using my login and password\nWhat to do if quotes “froze”?\nWhat to do if the chart is not displayed and the window “No connection” pops up?"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/trading-platforms-metatrader-4-5/what-should-i-do-if-my-trading-platform-has-no-connection/",
+        "title": "“No Connection” Error",
+        "content": "Connection to the server may be lost due to poor internet quality or issues on the server side. To resolve the problem, please follow these steps:\nCheck the stability and quality of your internet connection.\nIf no issues are found, try rescanning the servers. To do this, click on the “No Connection” message in the bottom-right corner of the terminal and select “Rescan Servers.” (MT4).\nIf rescanning does not help, try reconnecting to your account via the platform’s main menu.\nIn the server field, manually enter one of the following IP addresses:\nMT4 Live Accounts:\n46.105.110.68:444\n85.17.64.45:1960\n109.234.159.126:1960\n34.246.250.216:1961\n18.193.48.40:444\nMT4 Demo Accounts:\n188.165.206.46:444\n188.124.37.51:1960\n3.127.25.194:1960\nMT5 Live Accounts:\n85.17.64.45:443\n85.17.64.45:1950\n34.246.250.216:443\n34.246.250.216:1950\n45.159.113.231:443\n45.159.113.231:1950\nMT5 Demo Accounts:\n52.18.32.194:443\n52.18.32.194:1950\n188.124.37.51:443\n188.124.37.51:1950\n51.75.241.104:1950\n51.75.241.104:443\n34.247.94.79:1950\n34.247.94.79:443\nIf you’re still seeing an error message after entering all the IP addresses, please contact our customer support team for further assistance."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/trading-platforms-metatrader-4-5/i-cant-download-the-platform-from-your-website-what-should-i-do/",
+        "title": "I can’t download the platform from your website. What should I do?",
+        "content": "Email our support specialists at\nsupport@amarkets.com\n. In the subject line of the letter, indicate “Cannot download MetaTrader”, and in the body of the letter indicate your operating system (Windows, macOS, Android, etc.) and which platform you would like to download – MT4/MT5 platform. Our support specialists will send you the installation file."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/trading-platforms-metatrader-4-5/i-cant-log-into-the-platform-using-my-login-and-password/",
+        "title": "I can’t log into the platform using my login and password",
+        "content": "Try changing your account password.\nIf this does not help, contact your personal manager or email our support specialists at\nsupport@amarkets.com\n. Indicate “Can’t log into the platform” in the subject line, and your full name and account number in the body of the letter."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/trading-platforms-metatrader-4-5/metatrader-shows-unknown-characters-and-symbols-instead-of-my-language/",
+        "title": "MetaTrader shows unknown characters and symbols instead of my language",
+        "content": "You should configure the Region settings of your operating system for non-Unicode programs.\nFor Windows:\nControl Panel – Regional Options – Advanced Tab – Language for non-Unicode programs: you need to select Your language / Region\nFor macOS:\nSystem Preferences – Language&Region – Your language / Region"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/trading-platforms-metatrader-4-5/the-new-order-button-is-inactive/",
+        "title": "The “New order” button is inactive",
+        "content": "If the “New Order” button is inactive, it means that you have connected to your account using the investor password. When connecting, you have to use the trader’s password to be able to place orders. The trader’s password is used for logging into the trading account and allows you to open, close and modify your orders.\nThe investor password is only used to view the account. You can log into a trading account and view it, but you won’t be able to open, close or edit trades. Also, make sure to use the appropriate symbol suffixes for your account type. To display all symbols, right-click on a symbol and select “Show all”."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/trading-platforms-metatrader-4-5/trades-are-not-displayed-on-the-chart/",
+        "title": "Trades are not displayed on the chart",
+        "content": "Make sure that you opened the chart for the symbol you traded.\nFor example, you placed a trade for COCOAc (Fixed account), and the chart is displayed for COCOA (Standard Instant). In this case, your trade will not be displayed on the chart.\nAll accounts except for Standard Instant and Standard Islamic use suffixes in their symbol names.\nSuffixes for FX instruments:\nSuffix «с» on Fixed and Fixed Islamic accounts, e.g. COCOAc\nSuffix «b» on ECN accounts, e.g. COCOAb\nSuffix «d» on Standard Market accounts, e.g. COCOAd\nThere’s no suffix on Standard and Standard Islamic accounts, e.g. COCOA\nSuffixes for CFD instruments:\nSuffix «b» on all account types, e.g. COCOAb"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/trading-platforms-metatrader-4-5/what-to-do-if-quotes-froze/",
+        "title": "What to do if quotes “froze”?",
+        "content": "Interruptions of streaming quotes usually occur due to the loss of an Internet connection. In the desktop version of your terminal, you can check the connection status in the lower right corner. Your connection is lost if you see a blue icon or a No Connection sign.\nIn the mobile application, the status is displayed in the upper left corner of the side menu.\nFig. 1 – “No internet connection” status for desktop and application versions, respectively\nPlease note that cryptocurrencies are quoted during the weekends too. For other instruments, quotes will be “frozen”.\nIf FAQ didn’t help, please contact your personal manager or email us at\nsupport@amarkets.com\nindicating\n“Price quotes are not updated in the platform”\nin the subject line of the letter. Please specify your full name and account number in the body of the letter."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/trading-platforms-metatrader-4-5/what-to-do-if-the-chart-is-not-displayed-and-the-window-no-connection-pops-up/",
+        "title": "What to do if the chart is not displayed and the window “No connection” pops up?",
+        "content": "By default, charts are displayed for a Standard Instant account. If you have a different type of account, then you need to open a chart for the instrument with the appropriate suffix.\nFor example, the chart is open for COCOA, and you are authorized on the Fixed account. Then you need to find the COCOAc symbol in the list of instruments and open a chart for it.\nSuffixes for FX instruments:\nSuffix «с» on Fixed and Fixed Islamic accounts, e.g. COCOAc\nSuffix «b» on ECN accounts, e.g. COCOAb\nSuffix «d» on Standard Market accounts, e.g. COCOAd\nThere’s no suffix on Standard and Standard Islamic accounts, e.g. COCOA\nSuffixes for CFD instruments:\nSuffix «b» on all account types, e.g. COCOAb"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/verification-personal-data/",
+        "title": "Verification / Personal Data",
+        "content": "What is phone password?\nI did not receive an SMS verification code, what should I do?\nI entered the wrong email address during registration. How to change it?\nMy verification request hasn’t been processed within one business day. What should I do?\nMy verification documents aren’t uploading. What should I do?"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/verification-personal-data/i-did-not-receive-an-sms-verification-code-what-should-i-do/",
+        "title": "I did not receive an SMS verification code, what should I do?",
+        "content": "Typically, a confirmation code arrives almost immediately. If you haven’t received your SMS-code, this may be due to delays or interruptions on the side of your mobile operator.\nWait a few minutes, and if the message doesn’t arrive, go back to the\nPhone numbers management\npage and try to resend the code.\nIf this does not help, send an email at\nsupport@amarkets.com\nindicating\n“Can’t receive SMS verification code”\nin the subject line of the letter, and your full name, wallet number and phone number to confirm in the body of the letter."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/verification-personal-data/i-entered-the-wrong-email-address-during-registration-how-to-change-it/",
+        "title": "I entered the wrong email address during registration. How to change it?",
+        "content": "To change your email address, you need to go to your\nPersonal area\n. At the top of the screen, you will see a verification widget. Click E-mail Confirmation → Change email, then enter the correct email address and click the Verify button.\nYou will receive an email with a confirmation link. Follow the link to verify your address. Once you do, your old email address will be deleted from the database, and the new one will be available for authorization in your Personal area.\nTo change the already verified email contact your personal manager or email us at\nsupport@amarkets.com\nindicating\n“Change my email address”\nin the subject line of the letter and your full name and wallet number in the body of the letter."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/verification-personal-data/my-verification-documents-arent-uploading-what-should-i-do/",
+        "title": "My verification documents aren’t uploading. What should I do?",
+        "content": "Email our specialists at\nsupport@amarkets.com\nindicating\n“Can’t upload verification documents”\nin the subject line of the letter. In the body of the letter, indicate the number of your wallet and attach the necessary photos."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/verification-personal-data/my-verification-request-hasnt-been-processed-within-one-business-day-what-should-i-do/",
+        "title": "My verification request hasn’t been processed within one business day. What should I do?",
+        "content": "If your request hasn’t been processed within 24 hours on a business day, please email us at\nsupport@amarkets.com\nindicating\n“Request for verification has not been processed”\nin the subject line of the letter. In the body of the letter, please indicate the number of your wallet and your full name."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/not-working/verification-personal-data/what-is-phone-password/",
+        "title": "What is phone password?",
+        "content": "The phone password is requested by the company’s employees when carrying out the client’s trades by phone, as well as to change the main password. We recommend you not to disclose this password to anyone."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/affiliate-programs/",
+        "title": "Partnership Programs",
+        "content": "How do AMarkets' Affiliate Programs work?\nHow to add a client to an affiliate group if they did not use a referral link or partner code when registering an account with AMarkets?\nCan I refer other partners and earn income from their activity?\nDo I need to add each new trading account to the affiliate group?\nAre there any restrictions on the validity period of affiliate tags?\nHow do affiliates earn under the Webmaster model?\nHow do affiliates earn under the Agent model?\nCan Rewards Be Withdrawn to Someone Else's Account (Wallet)?\nIs a Partner Rewarded for the Profitable Trades of Their Referrals?\nWhat Are Typical Conversion Rates for Opened and Funded Accounts?\nWhat Are the Main Sources of Client Acquisition at AMarkets?\nWhat Personal Information Is Required to Register as a Partner?"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/affiliate-programs/if-a-client-who-has-a-trading-account-with-amarkets-opens-a-new-account-using-the-referral-link-will-he-be-linked-to-the-partners-group/",
+        "title": "Do I need to add each new trading account to the affiliate group?",
+        "content": "No, you don’t need to add each new trading account to the affiliate group. At AMarkets, the entire client personal account (AMarkets Personal Area) is added to the affiliate group. Any subsequent trading accounts opened within that personal account will be automatically included in the same affiliate group. This ensures partners don’t miss out on potential earnings from their referrals."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/affiliate-programs/how-do-amarkets-affiliate-programs-work/",
+        "title": "How do AMarkets’ Affiliate Programs work?",
+        "content": "AMarkets offers lucrative affiliate programs that reward partners for referring clients. Partners can attract clients using unique referral links or partner codes. When a client signs up using these links or codes, they are automatically assigned to the affiliate group. This tracking is made possible through the use of cookies and affiliate tags.\nHere’s how it works:\nClient Acquisition.\nPartners use their unique referral links or partner codes to attract clients to AMarkets. This guarantees that each new client is assigned to the correct partner, provided the client’s cookies remain unchanged.\nClient Engagement.\nClients open live trading accounts, fund them, and start trading.\nPerformance Tracking.\nPartners can access detailed statistics in their Partner Area to assess the effectiveness of their advertising campaigns.\nAffiliate Rewards.\nPartners receive commissions in accordance with the terms and conditions of the selected\nrevenue model\n. Payments are made every working day in USD, provided all the required conditions are met.\nIf a referral is lost for any reason, the partner can ask the client to manually add their account to the affiliate group through their\nPersonal Area\n.\nAMarkets also proactively works to recover lost referrals. Our affiliate program specialists regularly review accounts without assigned affiliates by analyzing UTM tags. If a partner can be identified, we manually add the account to their group. This added service benefits all AMarkets partners.\nAMarkets’\nAgent\nrevenue model features a multi-level structure, enabling affiliates to earn from clients referred by level 2 and level 3 partners, thereby generating passive income. This option is unavailable for the\nWebmaster\nprogram.\nIn addition, each partner receives free access to a variety of customer acquisition tools and advertising materials, including referral links, banners, widgets, and promotional videos."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/deposit-withdrawal-finance/",
+        "title": "Payment Systems",
+        "content": "What Is the Minimum Deposit Amount?\nIs There a Deposit Limit?\nHow Can I Verify My Payment Method?\nWhat Currencies Are Available for Depositing Funds?\nCan I Deposit and Withdraw Funds on Weekends and Holidays?\nHow to Withdraw Funds\nHow Can I Deposit Funds into My Account?\nHow Long Does It Take to Process Deposit and Withdrawal Transactions?\nWhy Was My Withdrawal Amount Returned to My AMarkets Account?\nWhy Was My Withdrawal Request Rejected with the \"Insufficient funds\" Message?\nCan I Use a Different Email Address When Funding My Account Through a Payment System?\nDo You Need to Deposit Real Money to Trade on a Demo Account?\nIs it Possible to Deposit and Withdraw Funds Using Different Bank Cards?\nHow to Check Transactions Made with a Bitcoin Wallet\nInternal Transfer\nHow to Fund Your AMarkets Account Using Tether\nHow to Fund Your AMarkets Account with Bitcoin\nDeposits and Withdrawals via Neteller\nDepositing via Bank Cards\nAll You Need to Know About Financial Transactions\nHow to Withdraw Funds Using Cryptocurrencies\nWhy Can't I See My Preferred Payment Method in AMarkets?\nHow to withdraw funds from a trading account?\nDo you provide compensation for the deposit and withdrawal fees?\nCan I top up my trading account with cash at the AMarkets’ office?\nCan I top my account using details belonging to third parties?\nHow can I find out if funds have been credited to my account?\nWhat deposit methods are available?\nHow to make a deposit?\nHow to fund an account via Mercuryo - Visa, Mastercard (BTC)?\nCan I Fund My Account Using Different Bank Cards?\nCan I Withdraw Funds Using a Different Payment Method?\nCan I withdraw funds from my account if I have open positions?\nHow to Fund a Demo Account?\nCan I Make a Deposit with a Negative Balance?\nCan I Make a Deposit Using my Friend's Payment Method?\nWhat Is the Minimum Deposit to Start Trading?\nHow to Deposit and Withdraw Funds Quickly?\nCan I Withdraw Funds If I Have Open Positions?\nWhere Can I Check the Status of My Withdrawal or Internal Transfer?\nWhere to Find the CVV Number on Your Bank Card?\nHow to Cancel a Deposit or Withdrawal Request?"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/deposit-withdrawal-finance/can-i-top-my-account-using-details-belonging-to-third-parties/",
+        "title": "Can I top my account using details belonging to third parties?",
+        "content": "We inform you that all third-party transactions are prohibited. In cases when a trading account was funded using third-party payment details, the funds will be returned back to the sender’s account."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/deposit-withdrawal-finance/can-i-top-up-my-trading-account-with-cash-at-the-amarkets-office/",
+        "title": "Can I top up my trading account with cash at the AMarkets’ office?",
+        "content": "No, AMarkets does not accept cash. For more information on available payment methods see\nthis\npage."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/deposit-withdrawal-finance/can-i-withdraw-funds-from-my-account-if-i-have-open-positions/",
+        "title": "Can I withdraw funds from my account if I have open positions?",
+        "content": "Yes, you can withdraw funds if you have open positions, but the withdrawal amount cannot exceed your free margin. Please note, that the Client takes all the risks associated with positions closure due to insufficient funds in the account."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/deposit-withdrawal-finance/do-you-provide-compensation-for-the-deposit-and-withdrawal-fees/",
+        "title": "Do you provide compensation for the deposit and withdrawal fees?",
+        "content": "Compensation for the deposit commission is paid automatically.\nAn exception is a bank transfer, as funds are credited to the account within 5 business days. After the payment is made, send a copy of the payment receipt to your personal manager in an Email. Compensation will be credited within 1 business day after the funds are credited to the account.\nAMarkets does not charge any additional commission on withdrawal in its favor. When withdrawing funds from your account, you only pay transaction fees charged by the payment system. See the transaction fees for each payment method and processing time for withdrawals\nhere\n."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/deposit-withdrawal-finance/how-can-i-find-out-if-funds-have-been-credited-to-my-account/",
+        "title": "How can I find out if funds have been credited to my account?",
+        "content": "1) You can check the status of your transaction:\nin your Personal Area in the\nTransactions History\nsection\nin the AMarkets’ app in\nGoogle Play\nor\nApp Store\nby selecting the desired account and tapping on Transactions History\n2) You will receive an email notification that funds have been credited to your account. If you want to receive notifications delivered as SMS text messages, you need to subscribe\nhere\n.\n3) You can check your account balance directly in the trading terminal."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/deposit-withdrawal-finance/how-to-fund-an-account-via-mercuryo-visa-mastercard-btc/",
+        "title": "How to fund an account via Mercuryo – Visa, Mastercard (BTC)?",
+        "content": "This video shows you how to fund your trading account with AMarkets through Mercuryo processing using a bank card."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/deposit-withdrawal-finance/how-to-make-a-deposit/",
+        "title": "How to make a deposit?",
+        "content": "There are 2 ways to top up your trading account:\n1) Through your\nPersonal area\nin your browser.\n2) Through the AMarkets’ app in\nGoogle Play\nor\nApp Store\n. To do this, you need to go to the account card and tap “Deposit”.\nPlease note:\n1) To be able to fund your trading account, you have to complete the identity verification\n2) The minimum deposit to start trading is $100/€100"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/deposit-withdrawal-finance/how-to-withdraw-funds-from-a-trading-account/",
+        "title": "How to withdraw funds from a trading account?",
+        "content": "1) Through your Personal area in the\nWithdrawal\nsection.\n2) Through the AMarkets’ app in\nGoogle Play\nor\nApp Store\n. Go to the account card and tap the “Withdrawal” button.\nPlease note that before sending a withdrawal request, you need to make sure that your payment details have been successfully confirmed and verified. You can upload the documents and learn more about the verification requirements in the\nVerification\nsection."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/deposit-withdrawal-finance/what-deposit-methods-are-available/",
+        "title": "What deposit methods are available?",
+        "content": "All the available deposit options, fees and processing time are listed on our website in the\nDeposit Funds\nsection."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/account-opening/",
+        "title": "Account Opening",
+        "content": "How to restore access to your personal cabinet and change personal cabinet's password\nStandard Account\nECN Account\nDoes AMarkets Charge a Commission for Deposits and Withdrawals?\nZero Account\nHow do I connect to a VPS?\nWhat is the AMarkets VPS service?\nWhat leverage ratios does AMarkets offer?\nWhat is Leverage?\nWhat bonuses can I get at AMarkets?\nWhat is a phone password?\nHow to open an additional trading/demo account?\nHow to open a live trading account with AMarkets?\nWho can become an AMarkets’ client?\nHow to open an account with AMarkets?\nWhat is the difference between Live and Demo account?\nWhat Types of Accounts Are Available for New Traders?\nIs the spread on Fixed MT4 account always fixed?\nHow to change my account type?\nHow do I open a demo account?\nHow much money do I need to start trading with AMarkets?\nWhat are the login and password? Where do I enter them?\nWhat is an investor password?\nWhere can I get an investor password and how to change it?"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/account-opening/how-do-i-connect-to-a-vps/",
+        "title": "How do I connect to a VPS?",
+        "content": "Open the “Start” menu in the desktop panel, then open the “Run” command box. Enter “mstsc” and click OK (or open the “Remote Desktop Connection” window by clicking on “Start” and selecting “All Programs” – “Accessories” – ” Remote Desktop Connection “). Then enter the server IP that was shown to you after your VPS request had been confirmed. Click the “Connect” button. In the window that appears, enter the username and password from your VPS server, which are available in “Services” section."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/account-opening/how-do-i-open-a-demo-account/",
+        "title": "How do I open a demo account?",
+        "content": "Open a demo account\non the website\nor in the AMarkets’ mobile application in\nGoogle Play\nor\nApp Store\nYou will be automatically redirected to a trading platform, where you can open trades without risking your own funds."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/account-opening/how-much-money-do-i-need-to-start-trading-with-amarkets/",
+        "title": "How much money do I need to start trading with AMarkets?",
+        "content": "To start trading you must have at least $100/€100 in your account."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/account-opening/how-to-change-my-account-type/",
+        "title": "How to change my account type?",
+        "content": "Go to your Personal area – Trading – Change your account type and send a request to change the type of your account. Requests are processed within an hour on normal business days.\nPlease note that there should be no open positions in your account at the time a request is sent."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/account-opening/how-to-open-a-live-trading-account-with-amarkets/",
+        "title": "How to open a live trading account with AMarkets?",
+        "content": "Open a live account\non the website\nor in the AMarkets’ mobile application in\nGoogle Play\nor\nApp Store\nComplete the identity verification process in your\nPersonal area\nor in the mobile application\nDeposit\n$100/€100 into your trading account\nOpen trades using MetaTrader platform. You can download\nMetaTrader 4\nor\nMetaTrader 5\ntrading platform for your device including Web terminal from our website.\nIf you have an account in the MT5 platform, you can trade directly through the AMarkets’ mobile app in\nGoogle Play\nor\nApp Store"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/account-opening/how-to-open-an-account-with-amarkets/",
+        "title": "How to open an account with AMarkets?",
+        "content": "You can open a\nLive\nor\nDemo\naccount. To do this, follow the appropriate link, fill out the form and click the “Open account” button."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/account-opening/how-to-open-an-additional-trading-demo-account/",
+        "title": "How to open an additional trading/demo account?",
+        "content": "This video will provide you with step-by-step instructions on how to register and open an additional trading/demo account with AMarkets."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/account-opening/how-to-restore-access-to-your-personal-cabinet-and-change-personal-cabinets-password/",
+        "title": "How to restore access to your personal cabinet and change personal cabinet’s password",
+        "content": "This video will tell you how to restore access to the trader’s Personal account area and change the password to it."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/account-opening/is-the-spread-on-fixed-mt4-account-always-fixed/",
+        "title": "Is the spread on Fixed MT4 account always fixed?",
+        "content": "Yes, for instruments with a fixed spread."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/account-opening/what-are-the-login-and-password-where-do-i-enter-them/",
+        "title": "What are the login and password? Where do I enter them?",
+        "content": "After the registration of your trading account, you will see your login/password (they will be also sent to your email address). The login and password are to be entered to log into your account in the trading platform (MT4 или MT5). Select AMarkets-Real from the “server” list to make sure the connection is successful."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/account-opening/what-bonuses-can-i-get-at-amarkets/",
+        "title": "What bonuses can I get at AMarkets?",
+        "content": "You can find information about all current bonuses and promotions offered by AMarkets on\nour website,\nor you can ask a question to customer support."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/account-opening/what-is-a-phone-password/",
+        "title": "What is a phone password?",
+        "content": "The phone password is the password used to identify you as the account holder when contacting company employees. When you open a new trading account, the phone password is generated automatically."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/account-opening/what-is-an-investor-password/",
+        "title": "What is an investor password?",
+        "content": "Investor password allows you to log into the trader’s account, see the account status, monitor and analyze trades but does not allow you to place orders."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/account-opening/what-is-leverage/",
+        "title": "What is Leverage?",
+        "content": "Leverage is the ratio between the amount of the collateral (margin) and the borrowed funds: 1:100, 1:200, 1:500, 1:1000. A 1:100 leverage means that in order to place a trade, you need to have 100 times less funds in your trading account than the transaction amount."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/account-opening/what-is-the-amarkets-vps-service/",
+        "title": "What is the AMarkets VPS service?",
+        "content": "VPS (Virtual Private Server) is a virtual dedicated server that works around the clock and is constantly connected to the Internet. Using this service, you don’t have to spend hours in front of your screen and monitor the work of the trading platform. The VPS is continuously working, so your trading terminal is always on. You can order this service in your Personal area in the “Services” section. Please note that AMarkets VPS service is available only after full verification of your account."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/account-opening/what-is-the-difference-between-live-and-demo-account/",
+        "title": "What is the difference between Live and Demo account?",
+        "content": "Demo account allows you to trade risk-free, without investing your own funds. We offer a Demo account with\n$10,000\nof virtual money.\nThat’s the only difference between Demo and Live Accounts. All orders are placed and executed in real market conditions."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/account-opening/where-can-i-get-an-investor-password-and-how-to-change-it/",
+        "title": "Where can I get an investor password and how to change it?",
+        "content": "The investor password is emailed to you together with the main account data.\nYou can change the investor password in MetaTrader platform in the Settings section (\nCtrl + O\nfor Windows,\nControl+O\nfor MacOS)"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/account-opening/who-can-become-an-amarkets-client/",
+        "title": "Who can become an AMarkets’ client?",
+        "content": "Any person over the age of 18 not residing in the\nfollowing countries\ncan become an AMarkets’ client."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/verification-personal-data/",
+        "title": "Verification / Personal Data",
+        "content": "How to Withdraw Funds?\nYour AMarkets Account\nFinance\nSettings\nWeb terminal, Copy trading, My profile, My achievements, and Cashback\nServices\nHow to Change Your E-mail Address in Your AMarkets Account\nHow to Verify Your Phone Number\nWhat Is My Cashback Level?\nHow do I confirm my mobile phone number?\nHow to Create a Withdrawal Template?\nHow to Verify Another Payment Method?\nHow to Claim a Reward for Achievements?\nHow to enable/disable login confirmation (2FA)\nHow to pass extra verification at AMarkets?\nWhat is identity verification for? What should I get verified?\nHow to complete the general verification?\nHow can I change my name?"
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/verification-personal-data/how-can-i-change-my-name/",
+        "title": "How can I change my name?",
+        "content": "You can edit your name in the\nPersonal Information section\nof your Personal area."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/verification-personal-data/how-do-i-confirm-my-mobile-phone-number/",
+        "title": "How do I confirm my mobile phone number?",
+        "content": "Enter the correct phone number in the\nPhone numbers management\nsection and click Confirm. You will receive an SMS-code, enter it in the appropriate field."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/verification-personal-data/how-to-complete-the-general-verification/",
+        "title": "How to complete the general verification?",
+        "content": "The general verification consists of 3 sequential stages:\nConfirmation of an\ne-mail address\n. A confirmation letter will be sent to your email address immediately after registration. Click on the confirmation link to verify your email address.\nConfirmation of a\nphone number\n, specified during registration. To verify your phone number, enter the SMS-code and press the Confirm button.\nConfirmation of your\npassport / ID card\n. To do this, fill in the appropriate fields: series and number, date of issue, date of birth. Next, upload a color photo of your document (not a scan) and click “Send”.\nYour full name indicated during registration should be an exact match to the details on your identification document.\nYou can edit your name by sending a request in the\nPersonal Information\nsection.\nAll requests are processed within one business day. Once the request is processed, the status in the verification section of your Personal area will be updated and you will receive an email notification."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/verification-personal-data/how-to-pass-extra-verification-at-amarkets/",
+        "title": "How to pass extra verification at AMarkets?",
+        "content": "This video will tell you how to verify your payment system in your AMarkets Personal account area."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/verification-personal-data/how-to-change-add-a-phone-number/",
+        "title": "How to Verify Your Phone Number",
+        "content": "After confirming your email, you will receive a code on the phone number provided during registration. Enter this code in your AMarkets account. If you did not receive the code, please contact our support team for further assistance.\nTo change your phone number, you need to:\nLog in to your personal account, go to\nMy profile ⇒ Contact information\n.\nClick the Edit icon to the right of the phone number.\nIn the opened window, select the country code and enter your phone number without the country code.\nClick on the Change phone number button.\nAfter that, a new page will open where you need to enter the SMS code sent to your phone number.\nSince your phone number is the primary way to contact you, to complete the phone number change process, please contact technical support through the chat in your AMarkets account. The chat is located at the bottom right of the screen or via Telegram at\nthis link\n.\nYou can also send an inquiry to\nsupport@amarkets.com\n."
+    },
+    {
+        "url": "https://www.amarkets.com/research-education/faq/personal-area/verification-personal-data/what-is-identity-verification-for-what-should-i-get-verified/",
+        "title": "What is identity verification for? What should I get verified?",
+        "content": "Verification is a confirmation of your identity and personal data to ensure the security of your funds and access your Personal area and the trading platform.\nTo trade on a demo account you don’t need to complete verification.\nTo trade on a live account and be able to deposit funds, you are required to verify your:\ne-mail address\nphone number\npassport or ID card\nTo withdraw funds from the account, you will have to first\nverify your bank card or e-Wallet\nused to make a deposit and where you would like to withdraw your funds to.\nIn some cases, the financial service may request additional documents for verification."
+    }
+]

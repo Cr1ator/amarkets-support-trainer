@@ -1,0 +1,31 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environment ---
+.venv/
+venv/
+env/
+
+# --- Database ---
+# Важно: не загружать локальную БД с историей
+*.db
+*.sqlite3
+sessions.db
+
+# --- Logs ---
+*.log
+app/logs/*
+logs/*
+!app/logs/.gitkeep
+!logs/.gitkeep
+
+# --- Environment Variables ---
+.env
+
+# --- IDE & OS ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
