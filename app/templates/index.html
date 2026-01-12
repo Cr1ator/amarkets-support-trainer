@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AMarkets Support Trainer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              am: {
+                black: "#0b0e11" /* Основной фон */,
+                dark: "#15191f" /* Сайдбар/Хедер */,
+                card: "#1e232b" /* Карточки */,
+                green: "#6abf69" /* Акцент */,
+                greenHover: "#5ba55a",
+                gold: "#ff9f00" /* Вторичный акцент */,
+                text: "#e1e1e1" /* Основной текст */,
+                subtext: "#8b95a5" /* Вторичный текст */,
+                border: "#2a303b" /* Границы */,
+              },
+            },
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+            },
+            boxShadow: {
+              glow: "0 0 15px rgba(106, 191, 105, 0.15)",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-am-black text-am-text h-screen flex font-sans overflow-hidden selection:bg-am-green selection:text-white"
+  >
+    <!-- Sidebar -->
+    <aside
+      class="w-80 bg-am-dark flex flex-col border-r border-am-border shadow-2xl z-30 shrink-0"
+    >
+      <!-- Logo Area -->
+      <div
+        class="h-20 px-6 border-b border-am-border flex items-center gap-4 shrink-0"
+      >
+        <div
+          class="w-10 h-10 flex items-center justify-center bg-transparent border border-am-gold/50 rounded-lg shadow-[0_0_10px_rgba(255,159,0,0.1)]"
+        >
+          <span class="text-am-gold font-bold text-2xl leading-none pt-1"
+            >A</span
+          >
+        </div>
+        <div class="flex flex-col justify-center">
+          <h1 class="text-lg font-bold tracking-wide text-white leading-tight">
+            AMARKETS
+          </h1>
+          <p
+            class="text-[10px] text-am-subtext uppercase tracking-widest font-medium"
+          >
+            Support Trainer
+          </p>
+        </div>
+      </div>
+
+      <!-- Tabs Navigation -->
+      <div class="flex border-b border-am-border bg-am-card/30 shrink-0">
+        <button
+          onclick="showTab('settings')"
+          id="tabSettings"
+          class="flex-1 py-4 text-[11px] font-bold uppercase tracking-wider tab-active transition-all duration-200 hover:bg-am-card/50"
+        >
+          <i class="fa-solid fa-sliders mr-2"></i> Настройки
+        </button>
+        <button
+          onclick="showTab('history')"
+          id="tabHistory"
+          class="flex-1 py-4 text-[11px] font-bold uppercase tracking-wider text-am-subtext hover:text-white transition-all duration-200 hover:bg-am-card/50"
+        >
+          <i class="fa-solid fa-clock-rotate-left mr-2"></i> История
+        </button>
+        <button
+          onclick="showTab('stats')"
+          id="tabStats"
+          class="flex-1 py-4 text-[11px] font-bold uppercase tracking-wider text-am-subtext hover:text-white transition-all duration-200 hover:bg-am-card/50"
+        >
+          <i class="fa-solid fa-chart-line mr-2"></i> Инфо
+        </button>
+      </div>
+
+      <!-- Settings Panel -->
+      <div
+        id="panelSettings"
+        class="p-6 flex-1 overflow-y-auto space-y-6 custom-scrollbar"
+      >
+        <!-- API Key -->
+        <div class="group">
+          <label
+            class="block text-[11px] font-bold text-am-subtext uppercase mb-2 group-focus-within:text-am-green transition-colors"
+            >Mistral API Key</label
+          >
+          <div class="relative">
+            <input
+              type="password"
+              id="apiKey"
+              placeholder="sk-..."
+              class="w-full bg-am-black border border-am-border rounded-lg pl-4 pr-10 py-3 text-sm focus:outline-none focus:border-am-green focus:ring-1 focus:ring-am-green transition-all placeholder-am-subtext/30 text-white shadow-inner"
+            />
+
+            <i
+              class="fa-solid fa-key absolute right-4 top-1/2 -translate-y-1/2 text-am-subtext/50"
+            ></i>
+          </div>
+        </div>
+
+        <!-- Language -->
+        <div>
+          <label
+            class="block text-[11px] font-bold text-am-subtext uppercase mb-2"
+            >Язык клиента</label
+          >
+          <div class="relative">
+            <select
+              id="language"
+              class="w-full bg-am-black border border-am-border rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-am-green appearance-none cursor-pointer text-white shadow-sm hover:border-am-subtext/50 transition-colors"
+            >
+              <option value="Russian">🇷🇺 Русский</option>
+              <option value="English">🇬🇧 English</option>
+              <option value="Spanish">🇪🇸 Español</option>
+              <option value="Indonesian">🇮🇩 Bahasa Indonesia</option>
+              <option value="Turkish">🇹🇷 Türkçe</option>
+            </select>
+            <i
+              class="fa-solid fa-chevron-down absolute right-4 top-3.5 text-am-subtext pointer-events-none text-xs"
+            ></i>
+          </div>
+        </div>
+
+        <!-- Difficulty -->
+        <div>
+          <label
+            class="block text-[11px] font-bold text-am-subtext uppercase mb-2"
+            >Уровень сложности</label
+          >
+          <div class="grid grid-cols-1 gap-2.5">
+            <label class="cursor-pointer relative group">
+              <input
+                type="radio"
+                name="difficulty"
+                value="easy"
+                class="peer sr-only"
+              />
+              <div
+                class="p-3 bg-am-black border border-am-border rounded-lg peer-checked:border-am-green peer-checked:bg-am-green/5 transition-all flex items-center gap-3 group-hover:border-am-subtext/50"
+              >
+                <div
+                  class="w-2.5 h-2.5 rounded-full bg-green-500 shadow-[0_0_8px_rgba(34,197,94,0.4)]"
+                ></div>
+                <span class="text-sm font-medium">Лёгкий</span>
+              </div>
+            </label>
+            <label class="cursor-pointer relative group">
+              <input
+                type="radio"
+                name="difficulty"
+                value="normal"
+                checked
+                class="peer sr-only"
+              />
+              <div
+                class="p-3 bg-am-black border border-am-border rounded-lg peer-checked:border-am-green peer-checked:bg-am-green/5 transition-all flex items-center gap-3 group-hover:border-am-subtext/50"
+              >
+                <div
+                  class="w-2.5 h-2.5 rounded-full bg-yellow-500 shadow-[0_0_8px_rgba(234,179,8,0.4)]"
+                ></div>
+                <span class="text-sm font-medium">Средний</span>
+              </div>
+            </label>
+            <label class="cursor-pointer relative group">
+              <input
+                type="radio"
+                name="difficulty"
+                value="hard"
+                class="peer sr-only"
+              />
+              <div
+                class="p-3 bg-am-black border border-am-border rounded-lg peer-checked:border-am-green peer-checked:bg-am-green/5 transition-all flex items-center gap-3 group-hover:border-am-subtext/50"
+              >
+                <div
+                  class="w-2.5 h-2.5 rounded-full bg-red-500 shadow-[0_0_8px_rgba(239,68,68,0.4)]"
+                ></div>
+                <span class="text-sm font-medium">Сложный</span>
+              </div>
+            </label>
+            <label class="cursor-pointer relative group">
+              <input
+                type="radio"
+                name="difficulty"
+                value="bad_day"
+                class="peer sr-only"
+              />
+              <div
+                class="p-3 bg-am-black border border-am-border rounded-lg peer-checked:border-am-green peer-checked:bg-am-green/5 transition-all flex items-center gap-3 group-hover:border-am-subtext/50"
+              >
+                <div
+                  class="w-2.5 h-2.5 rounded-full bg-purple-500 shadow-[0_0_8px_rgba(168,85,247,0.4)]"
+                ></div>
+                <span class="text-sm font-medium">Плохой день</span>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Topic -->
+        <div>
+          <label
+            class="block text-[11px] font-bold text-am-subtext uppercase mb-2"
+            >Тема обращения</label
+          >
+          <div class="relative">
+            <select
+              id="topic"
+              class="w-full bg-am-black border border-am-border rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-am-green appearance-none cursor-pointer text-white truncate pr-10 shadow-sm hover:border-am-subtext/50 transition-colors"
+            >
+              <option>Загрузка...</option>
+            </select>
+            <i
+              class="fa-solid fa-chevron-down absolute right-4 top-3.5 text-am-subtext pointer-events-none text-xs"
+            ></i>
+          </div>
+          <label
+            class="flex items-center gap-2 mt-3 cursor-pointer group select-none"
+          >
+            <input
+              type="checkbox"
+              id="randomTopic"
+              class="w-4 h-4 rounded border-am-border bg-am-black text-am-green focus:ring-am-green focus:ring-offset-0 cursor-pointer"
+            />
+            <span
+              class="text-sm text-am-subtext group-hover:text-white transition-colors"
+              >Случайная тема</span
+            >
+          </label>
+        </div>
+
+        <button
+          onclick="startTraining()"
+          id="startBtn"
+          class="w-full bg-am-green hover:bg-am-greenHover text-white font-bold py-3.5 rounded-lg shadow-glow transition-all active:scale-[0.98] uppercase tracking-wide text-xs flex items-center justify-center gap-2 mt-4"
+        >
+          <i class="fa-solid fa-play"></i> Начать тренировку
+        </button>
+
+        <!-- Quick Stats Mini -->
+        <div class="pt-6 mt-2 border-t border-am-border">
+          <div class="flex justify-between text-xs text-am-subtext mb-2">
+            <span>Всего сессий:</span>
+            <span id="statTotal" class="text-white font-bold">0</span>
+          </div>
+          <div class="flex justify-between text-xs text-am-subtext">
+            <span>Средний балл:</span>
+            <span id="statAvg" class="text-am-green font-bold">0</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- History Panel -->
+      <div
+        id="panelHistory"
+        class="flex-1 overflow-y-auto hidden flex flex-col bg-am-dark"
+      >
+        <div
+          class="p-4 border-b border-am-border space-y-3 bg-am-dark/95 backdrop-blur sticky top-0 z-10"
+        >
+          <div class="relative">
+            <input
+              type="text"
+              id="historySearch"
+              placeholder="Поиск по теме..."
+              class="w-full bg-am-black border border-am-border rounded-lg pl-9 pr-3 py-2.5 text-sm focus:outline-none focus:border-am-green placeholder-am-subtext text-white transition-colors"
+            />
+            <i
+              class="fa-solid fa-search absolute left-3 top-3 text-am-subtext text-xs"
+            ></i>
+          </div>
+          <div class="flex gap-2">
+            <select
+              id="historyScoreFilter"
+              class="flex-1 bg-am-black border border-am-border rounded-lg px-3 py-2 text-xs text-white focus:border-am-green outline-none cursor-pointer"
+            >
+              <option value="">Все оценки</option>
+              <option value="70-100">70+ (Отлично)</option>
+              <option value="50-69">50-69 (Средне)</option>
+              <option value="0-49">0-49 (Плохо)</option>
+            </select>
+            <button
+              onclick="exportSessions()"
+              class="px-3 py-2 bg-am-card border border-am-border hover:bg-am-border rounded-lg text-am-subtext hover:text-white transition-colors"
+              title="Экспорт CSV"
+            >
+              <i class="fa-solid fa-download"></i>
+            </button>
+          </div>
+        </div>
+        <div
+          id="historyList"
+          class="flex-1 overflow-y-auto p-4 space-y-3 custom-scrollbar"
+        >
+          <!-- Items will be injected here -->
+        </div>
+      </div>
+
+      <!-- Stats Panel -->
+      <div
+        id="panelStats"
+        class="p-6 flex-1 overflow-y-auto hidden space-y-8 custom-scrollbar"
+      >
+        <div>
+          <h3
+            class="text-[11px] font-bold text-am-subtext uppercase mb-3 tracking-wider"
+          >
+            Динамика качества
+          </h3>
+          <div
+            class="bg-am-black border border-am-border rounded-xl p-4 h-48 relative shadow-inner"
+          >
+            <canvas id="trendsChart"></canvas>
+          </div>
+        </div>
+
+        <div>
+          <h3
+            class="text-[11px] font-bold text-am-subtext uppercase mb-3 tracking-wider"
+          >
+            По сложности
+          </h3>
+          <div id="difficultyStats" class="space-y-2"></div>
+        </div>
+
+        <div>
+          <h3
+            class="text-[11px] font-bold text-am-subtext uppercase mb-3 tracking-wider"
+          >
+            По темам
+          </h3>
+          <div id="topicsStats" class="space-y-2"></div>
+        </div>
+      </div>
+
+      <!-- Active Profile Card (Bottom Sidebar) -->
+      <div
+        id="profileCard"
+        class="p-5 bg-am-card border-t border-am-border hidden animate-in slide-in-from-bottom-4 shrink-0"
+      >
+        <div class="flex justify-between items-center mb-4">
+          <h3
+            class="text-[10px] uppercase text-am-gold font-bold tracking-widest flex items-center gap-2"
+          >
+            <span
+              class="w-1.5 h-1.5 rounded-full bg-am-gold animate-pulse"
+            ></span>
+            Клиент на линии
+          </h3>
+          <span
+            id="emotionIndicator"
+            class="text-[10px] px-2 py-0.5 rounded bg-am-black border border-am-border font-medium"
+          ></span>
+        </div>
+        <div class="space-y-3">
+          <div class="flex items-center gap-3">
+            <div
+              class="w-8 h-8 rounded-lg bg-am-black border border-am-border flex items-center justify-center shrink-0 text-am-subtext"
+            >
+              <i class="fa-solid fa-graduation-cap text-xs"></i>
+            </div>
+            <div class="overflow-hidden">
+              <p class="text-[10px] text-am-subtext uppercase">Уровень</p>
+              <p
+                id="pLevel"
+                class="text-sm font-medium text-white leading-tight truncate"
+              >
+                -
+              </p>
+            </div>
+          </div>
+          <div class="flex items-center gap-3">
+            <div
+              class="w-8 h-8 rounded-lg bg-am-black border border-am-border flex items-center justify-center shrink-0 text-am-subtext"
+            >
+              <i class="fa-solid fa-bullseye text-xs"></i>
+            </div>
+            <div class="overflow-hidden">
+              <p class="text-[10px] text-am-subtext uppercase">Цель</p>
+              <p
+                id="pGoal"
+                class="text-sm font-medium text-white leading-tight truncate"
+              >
+                -
+              </p>
+            </div>
+          </div>
+          <div
+            id="pFalseBelief"
+            class="hidden mt-2 p-2.5 bg-red-500/10 border border-red-500/20 rounded-lg text-xs text-red-300 flex items-start gap-2"
+          >
+            <i class="fa-solid fa-triangle-exclamation mt-0.5 shrink-0"></i>
+            <span>Есть ложное убеждение</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col bg-am-black relative min-w-0">
+      <!-- Background Decoration -->
+      <div
+        class="absolute inset-0 bg-[url('https://www.amarkets.org/static/images/main-page-bg.jpg')] bg-cover bg-center opacity-[0.03] pointer-events-none"
+      ></div>
+      <div
+        class="absolute inset-0 bg-gradient-to-b from-am-black via-transparent to-am-black pointer-events-none"
+      ></div>
+
+      <!-- Header -->
+      <header
+        class="h-20 bg-am-dark/80 backdrop-blur-md border-b border-am-border px-8 flex justify-between items-center z-20 shrink-0"
+      >
+        <div class="flex items-center gap-6 overflow-hidden">
+          <div class="min-w-0">
+            <h2
+              id="chatTitle"
+              class="text-lg font-bold text-white tracking-tight truncate"
+            >
+              Добро пожаловать
+            </h2>
+            <div class="flex items-center gap-2 mt-0.5">
+              <span
+                class="w-1.5 h-1.5 rounded-full bg-am-subtext shrink-0"
+                id="statusDot"
+              ></span>
+              <p
+                id="chatSubtitle"
+                class="text-xs text-am-subtext uppercase tracking-wide truncate"
+              >
+                Система готова к работе
+              </p>
+            </div>
+          </div>
+          <!-- Timer -->
+          <div
+            id="timerBlock"
+            class="hidden bg-am-black border border-am-border rounded px-3 py-1.5 items-center gap-2 shadow-sm"
+          >
+            <i class="fa-solid fa-clock text-am-green text-xs"></i>
+            <span
+              id="timerDisplay"
+              class="text-sm font-mono text-white font-medium"
+              >00:00</span
+            >
+          </div>
+        </div>
+        <div class="flex gap-3 shrink-0">
+          <button
+            onclick="copyDialog()"
+            id="copyBtn"
+            class="hidden px-4 py-2 bg-am-card hover:bg-am-border border border-am-border text-white rounded-lg text-xs font-bold uppercase tracking-wide transition-colors"
+          >
+            <i class="fa-solid fa-copy mr-2"></i>Копировать
+          </button>
+          <button
+            onclick="finishAndEvaluate()"
+            id="finishBtn"
+            class="hidden px-6 py-2 bg-am-gold hover:bg-yellow-500 text-black font-bold rounded-lg text-xs uppercase tracking-wide transition-all shadow-lg shadow-am-gold/20 active:scale-95"
+          >
+            <i class="fa-solid fa-flag-checkered mr-2"></i>Завершить
+          </button>
+        </div>
+      </header>
+
+      <!-- Chat Area -->
+      <div
+        id="chatBox"
+        class="flex-1 overflow-y-auto p-8 space-y-6 custom-scrollbar relative z-0 scroll-smooth"
+      >
+        <div
+          class="flex flex-col items-center justify-center h-full text-am-subtext opacity-40 select-none"
+        >
+          <div
+            class="w-24 h-24 rounded-full bg-am-card border border-am-border flex items-center justify-center mb-6 shadow-lg"
+          >
+            <i class="fa-solid fa-headset text-4xl"></i>
+          </div>
+          <p class="text-lg font-medium">Выберите тему и начните тренировку</p>
+          <p class="text-sm mt-2">Используйте настройки слева для старта</p>
+        </div>
+      </div>
+
+      <!-- Escalation Warning -->
+      <div
+        id="escalationWarning"
+        class="hidden absolute bottom-28 left-1/2 -translate-x-1/2 bg-red-500/90 backdrop-blur-md text-white px-6 py-3 rounded-full shadow-2xl z-30 animate-bounce flex items-center gap-3 border border-red-400/50"
+      >
+        <i class="fa-solid fa-fire"></i>
+        <span class="font-medium text-sm"
+          >Клиент теряет терпение! Смените тон.</span
+        >
+      </div>
+
+      <!-- Input Area -->
+      <div class="p-6 bg-am-dark border-t border-am-border z-20 shrink-0">
+        <div class="max-w-5xl mx-auto relative">
+          <input
+            type="text"
+            id="msgInput"
+            placeholder="Напишите ответ клиенту..."
+            disabled
+            class="w-full bg-am-black border border-am-border rounded-xl pl-6 pr-16 py-4 text-white focus:outline-none focus:border-am-green focus:ring-1 focus:ring-am-green disabled:opacity-50 disabled:cursor-not-allowed transition-all shadow-inner text-sm"
+          />
+
+          <button
+            onclick="sendMessage()"
+            id="sendBtn"
+            disabled
+            class="absolute right-2 top-2 bottom-2 w-12 bg-am-green hover:bg-am-greenHover disabled:bg-am-border disabled:opacity-50 text-white rounded-lg flex items-center justify-center transition-all active:scale-95"
+          >
+            <i class="fa-solid fa-paper-plane text-sm"></i>
+          </button>
+        </div>
+        <div class="text-center mt-3">
+          <p class="text-[10px] text-am-subtext font-medium">
+            Enter — отправить • Ctrl+Enter — завершить диалог
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <!-- Evaluation Modal -->
+    <div
+      id="evalModal"
+      class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden flex items-center justify-center z-50 p-4 opacity-0 transition-opacity duration-300"
+    >
+      <div
+        class="bg-am-dark border border-am-border rounded-2xl shadow-2xl w-full max-w-5xl max-h-[90vh] overflow-y-auto transform scale-95 transition-transform duration-300 custom-scrollbar flex flex-col"
+      >
+        <!-- Modal Header -->
+        <div
+          class="p-6 border-b border-am-border flex justify-between items-center bg-am-dark sticky top-0 z-20 shrink-0"
+        >
+          <div class="flex items-center gap-4">
+            <div
+              class="w-12 h-12 rounded-xl bg-am-card border border-am-border flex items-center justify-center text-am-gold text-xl shadow-lg"
+            >
+              <i class="fa-solid fa-clipboard-check"></i>
+            </div>
+            <div>
+              <h2 class="text-xl font-bold text-white">Результаты оценки</h2>
+              <p
+                class="text-xs text-am-subtext uppercase tracking-wide font-medium"
+              >
+                Анализ сессии
+              </p>
+            </div>
+          </div>
+          <button
+            onclick="closeModal()"
+            class="w-8 h-8 rounded-lg bg-am-card hover:bg-am-border flex items-center justify-center text-am-subtext hover:text-white transition-colors"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <div class="p-8 space-y-8">
+          <!-- Top Stats Row -->
+          <div class="flex flex-col lg:flex-row gap-8">
+            <!-- Score Circle -->
+            <div
+              class="shrink-0 flex flex-col items-center justify-center bg-am-card border border-am-border rounded-2xl p-8 w-full lg:w-72 shadow-lg"
+            >
+              <div class="relative w-40 h-40">
+                <svg class="w-full h-full transform -rotate-90">
+                  <circle
+                    cx="80"
+                    cy="80"
+                    r="70"
+                    stroke="#15191f"
+                    stroke-width="10"
+                    fill="none"
+                  />
+                  <circle
+                    id="scoreCirclePath"
+                    cx="80"
+                    cy="80"
+                    r="70"
+                    stroke="#6abf69"
+                    stroke-width="10"
+                    fill="none"
+                    stroke-dasharray="440"
+                    stroke-dashoffset="440"
+                    stroke-linecap="round"
+                    class="transition-all duration-1000 ease-out"
+                  />
+                </svg>
+                <div
+                  class="absolute inset-0 flex items-center justify-center flex-col"
+                >
+                  <span
+                    id="scoreValue"
+                    class="text-5xl font-bold text-white tracking-tighter"
+                    >0</span
+                  >
+                  <span class="text-xs text-am-subtext uppercase font-bold mt-1"
+                    >Баллов</span
+                  >
+                </div>
+              </div>
+              <div
+                id="scoreVerdict"
+                class="mt-6 px-4 py-1.5 rounded-full text-xs font-bold uppercase bg-am-black border border-am-border text-white tracking-wide"
+              >
+                -
+              </div>
+            </div>
+
+            <!-- Key Metrics & Detailed Scores -->
+            <div class="flex-1 flex flex-col gap-4">
+              <!-- Metrics -->
+              <div class="grid grid-cols-3 gap-4">
+                <div
+                  class="bg-am-card border border-am-border rounded-xl p-5 flex flex-col items-center justify-center text-center shadow-sm"
+                >
+                  <i
+                    class="fa-solid fa-comments text-am-subtext mb-2 text-lg"
+                  ></i>
+                  <div id="evalMsgCount" class="text-2xl font-bold text-white">
+                    0
+                  </div>
+                  <div class="text-[10px] text-am-subtext uppercase font-bold">
+                    Сообщений
+                  </div>
+                </div>
+                <div
+                  class="bg-am-card border border-am-border rounded-xl p-5 flex flex-col items-center justify-center text-center shadow-sm"
+                >
+                  <i
+                    class="fa-solid fa-stopwatch text-am-subtext mb-2 text-lg"
+                  ></i>
+                  <div id="evalDuration" class="text-2xl font-bold text-white">
+                    0:00
+                  </div>
+                  <div class="text-[10px] text-am-subtext uppercase font-bold">
+                    Время
+                  </div>
+                </div>
+                <div
+                  class="bg-am-card border border-am-border rounded-xl p-5 flex flex-col items-center justify-center text-center shadow-sm"
+                >
+                  <i
+                    class="fa-solid fa-handshake text-am-subtext mb-2 text-lg"
+                  ></i>
+                  <div
+                    id="evalRetainedIcon"
+                    class="text-2xl font-bold text-white"
+                  >
+                    -
+                  </div>
+                  <div class="text-[10px] text-am-subtext uppercase font-bold">
+                    Удержание
+                  </div>
+                </div>
+              </div>
+
+              <!-- Detailed Scores Grid -->
+              <div
+                id="detailedScoresGrid"
+                class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3 flex-1"
+              >
+                <!-- Injected via JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Summary Section -->
+          <div class="grid md:grid-cols-2 gap-6">
+            <div
+              class="bg-am-card border border-am-border rounded-2xl p-6 shadow-sm flex flex-col"
+            >
+              <h3
+                class="text-xs font-bold text-white uppercase mb-4 flex items-center gap-2 pb-3 border-b border-am-border"
+              >
+                <i class="fa-solid fa-align-left text-am-gold"></i> Резюме
+                диалога
+              </h3>
+              <p
+                id="evalSummary"
+                class="text-sm text-am-subtext leading-relaxed flex-1"
+              >
+                -
+              </p>
+              <div
+                class="mt-6 pt-4 border-t border-am-border bg-am-black/30 -mx-6 -mb-6 p-6 rounded-b-2xl"
+              >
+                <p class="text-[10px] text-am-subtext uppercase font-bold mb-1">
+                  Итог
+                </p>
+                <p id="evalOutcome" class="text-sm font-medium text-white">-</p>
+              </div>
+            </div>
+            <div class="space-y-4 flex flex-col">
+              <div
+                class="bg-am-green/5 border border-am-green/20 rounded-2xl p-6 flex-1"
+              >
+                <h3
+                  class="text-xs font-bold text-am-green uppercase mb-3 flex items-center gap-2"
+                >
+                  <i class="fa-solid fa-check-circle"></i> Сильные стороны
+                </h3>
+                <ul
+                  id="evalStrengths"
+                  class="text-sm text-am-text space-y-2 list-disc list-inside marker:text-am-green/50"
+                ></ul>
+              </div>
+              <div
+                class="bg-red-500/5 border border-red-500/20 rounded-2xl p-6 flex-1"
+              >
+                <h3
+                  class="text-xs font-bold text-red-400 uppercase mb-3 flex items-center gap-2"
+                >
+                  <i class="fa-solid fa-circle-exclamation"></i> Зоны роста
+                </h3>
+                <ul
+                  id="evalWeaknesses"
+                  class="text-sm text-am-text space-y-2 list-disc list-inside marker:text-red-400/50"
+                ></ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Improvements (Ideal Responses) -->
+          <div
+            id="evalImprovementsBlock"
+            class="bg-purple-500/5 border border-purple-500/20 rounded-2xl p-6 hidden"
+          >
+            <h3
+              class="text-xs font-bold text-purple-400 uppercase mb-4 flex items-center gap-2"
+            >
+              <i class="fa-solid fa-wand-magic-sparkles"></i> Работа над
+              ошибками
+            </h3>
+            <div id="evalImprovementsList" class="space-y-4">
+              <!-- JS will populate this -->
+            </div>
+          </div>
+
+          <!-- Phrases Analysis -->
+          <div class="grid md:grid-cols-2 gap-6">
+            <div class="bg-am-card border border-am-border rounded-2xl p-6">
+              <h3
+                class="text-[10px] font-bold text-am-subtext uppercase mb-4 tracking-wider"
+              >
+                Удачные фразы
+              </h3>
+              <ul id="evalGoodPhrases" class="space-y-3"></ul>
+            </div>
+            <div class="bg-am-card border border-am-border rounded-2xl p-6">
+              <h3
+                class="text-[10px] font-bold text-am-subtext uppercase mb-4 tracking-wider"
+              >
+                Неудачные фразы
+              </h3>
+              <ul id="evalBadPhrases" class="space-y-3"></ul>
+            </div>
+          </div>
+
+          <!-- Recommendations -->
+          <div class="bg-blue-500/5 border border-blue-500/20 rounded-2xl p-6">
+            <h3
+              class="text-xs font-bold text-blue-400 uppercase mb-3 flex items-center gap-2"
+            >
+              <i class="fa-solid fa-lightbulb"></i> Рекомендации
+            </h3>
+            <ul
+              id="evalRecs"
+              class="text-sm text-am-text space-y-2 list-disc list-inside marker:text-blue-400/50"
+            ></ul>
+          </div>
+        </div>
+
+        <!-- Modal Footer -->
+        <div
+          class="p-6 border-t border-am-border bg-am-dark sticky bottom-0 flex gap-4 shrink-0 z-20"
+        >
+          <button
+            onclick="closeModal()"
+            class="flex-1 py-3.5 rounded-lg border border-am-border text-am-subtext hover:text-white hover:bg-am-card transition-colors font-bold text-xs uppercase tracking-wide"
+          >
+            Закрыть
+          </button>
+          <button
+            onclick="replaySession()"
+            id="replayBtn"
+            class="flex-1 py-3.5 rounded-lg bg-am-gold hover:bg-yellow-500 text-black font-bold transition-colors shadow-lg shadow-am-gold/10 text-xs uppercase tracking-wide"
+          >
+            <i class="fa-solid fa-rotate-left mr-2"></i>Переиграть
+          </button>
+          <button
+            onclick="restartTraining()"
+            class="flex-1 py-3.5 rounded-lg bg-am-green hover:bg-am-greenHover text-white font-bold transition-colors shadow-lg shadow-am-green/20 text-xs uppercase tracking-wide"
+          >
+            <i class="fa-solid fa-plus mr-2"></i>Новая тренировка
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+  </body>
+</html>
