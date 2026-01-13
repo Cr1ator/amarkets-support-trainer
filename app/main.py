@@ -44,11 +44,13 @@ active_sessions: Dict[str, SessionLog] = {}
 def generate_session_id() -> str:
     return datetime.now().strftime("%Y%m%d_%H%M%S") + "_" + uuid.uuid4().hex[:6]
 
+
 def remove_file(path: str):
     try:
         os.remove(path)
     except Exception:
         pass
+
 
 @app.get("/", response_class=HTMLResponse)
 async def read_root(request: Request):
@@ -110,6 +112,7 @@ async def get_stats():
 async def get_detailed_stats():
     return storage_service.get_detailed_stats()
 
+
 @app.get("/api/export/sessions")
 async def export_sessions(background_tasks: BackgroundTasks, format: ExportFormat = ExportFormat.JSON):
     sessions = storage_service.list_sessions(limit=10000)
@@ -133,6 +136,7 @@ async def export_sessions(background_tasks: BackgroundTasks, format: ExportForma
         )
 
     raise HTTPException(400, "Unsupported format")
+
 
 @app.post("/api/start", response_model=StartResponse)
 async def start_simulation(request: StartRequest):
@@ -215,13 +219,22 @@ async def chat(request: ChatRequest):
         raise HTTPException(
             status_code=400, detail="Сообщение не может быть пустым")
 
+    # Получаем сессию, чтобы узнать тему
+    session = active_sessions.get(request.session_id)
+    topic_context = session.profile.topic if session else "General Support"
+
     current_history = request.history.copy()
     current_history.append(ChatMessage(
         role="user", content=request.user_message.strip(), timestamp=datetime.now().isoformat()
     ))
 
     try:
-        ai_reply = await llm_service.chat_completion(request.api_key, [msg.model_dump() for msg in current_history])
+        # ПЕРЕДАЕМ topic_context В МЕТОД
+        ai_reply = await llm_service.chat_completion(
+            request.api_key,
+            [msg.model_dump() for msg in current_history],
+            topic_context=topic_context
+        )
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"LLM Error: {e}")
 
